@@ -1,0 +1,25 @@
+# 文本文件统一以 LF 存储，避免 Windows 的 CRLF 造成整文件级别的无谓 diff
+* text=auto eol=lf
+
+# 明确按文本处理的类型
+*.m    text eol=lf
+*.py   text eol=lf
+*.md   text eol=lf
+*.html text eol=lf
+*.css  text eol=lf
+*.json text eol=lf
+*.txt  text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+
+# 二进制类型不做任何行尾转换
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.svg  text eol=lf
+*.pdf  binary
+*.pptx binary
+*.docx binary
+*.xlsx binary
+*.mat  binary

@@ -1,0 +1,26 @@
+# ---------- Python 缓存 ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---------- 可重新生成的渲染 / 预览产物 ----------
+# PPT 逐页渲染图（约 80 MB），由组会ppt/build/ 下的脚本重新生成
+组会ppt/评审/preview/
+组会ppt/build/预览图/
+# 论文 PDF 的逐页渲染图，由工作材料/extract_pdfs.py 重新生成
+工作材料/cellfree_renders/
+
+# ---------- 第三方出版社 PDF（版权原因不入库） ----------
+# 清单见 文献/README.md；本地文件保留在磁盘上，需要入库时执行：
+#   git add -f 文献 && git commit -m "chore: add reference PDFs" && git push
+文献/*.pdf
+# 由上述 PDF 抽取的全文文本，同样不入库
+工作材料/pdf_text/
+
+# ---------- 系统文件 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

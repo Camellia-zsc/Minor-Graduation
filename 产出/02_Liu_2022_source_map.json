@@ -1,0 +1,1061 @@
+{
+  "paper": {
+    "title": "Integrated Sensing and Communications: Toward Dual-Functional Wireless Networks for 6G and Beyond",
+    "venue": "IEEE Journal on Selected Areas in Communications, 2022, 40(6): 1728-1767",
+    "source_type": "pdf",
+    "language": "en",
+    "source_path": "D:\\辅修毕设\\文献\\Liu 等 - 2022 - Integrated Sensing and Communications Toward Dual-Functional Wireless Networks for 6G and Beyond.pdf"
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "page": 1,
+      "type": "paragraph_or_section",
+      "order": 1,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S002",
+      "page": 1,
+      "type": "paragraph_or_section",
+      "order": 2,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S003",
+      "page": 2,
+      "type": "paragraph_or_section",
+      "order": 3,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S004",
+      "page": 2,
+      "type": "paragraph_or_section",
+      "order": 4,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S005",
+      "page": 3,
+      "type": "paragraph_or_section",
+      "order": 5,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S006",
+      "page": 3,
+      "type": "paragraph_or_section",
+      "order": 6,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S007",
+      "page": 4,
+      "type": "paragraph_or_section",
+      "order": 7,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S008",
+      "page": 4,
+      "type": "paragraph_or_section",
+      "order": 8,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S009",
+      "page": 5,
+      "type": "paragraph_or_section",
+      "order": 9,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S010",
+      "page": 6,
+      "type": "paragraph_or_section",
+      "order": 10,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S011",
+      "page": 7,
+      "type": "paragraph_or_section",
+      "order": 11,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S012",
+      "page": 8,
+      "type": "paragraph_or_section",
+      "order": 12,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S013",
+      "page": 8,
+      "type": "paragraph_or_section",
+      "order": 13,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S014",
+      "page": 8,
+      "type": "paragraph_or_section",
+      "order": 14,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S015",
+      "page": 8,
+      "type": "paragraph_or_section",
+      "order": 15,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S016",
+      "page": 8,
+      "type": "paragraph_or_section",
+      "order": 16,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S017",
+      "page": 9,
+      "type": "paragraph_or_section",
+      "order": 17,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S018",
+      "page": 10,
+      "type": "paragraph_or_section",
+      "order": 18,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S019",
+      "page": 10,
+      "type": "paragraph_or_section",
+      "order": 19,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S020",
+      "page": 12,
+      "type": "paragraph_or_section",
+      "order": 20,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S021",
+      "page": 13,
+      "type": "paragraph_or_section",
+      "order": 21,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S022",
+      "page": 14,
+      "type": "paragraph_or_section",
+      "order": 22,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S023",
+      "page": 14,
+      "type": "paragraph_or_section",
+      "order": 23,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S024",
+      "page": 15,
+      "type": "paragraph_or_section",
+      "order": 24,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S025",
+      "page": 16,
+      "type": "paragraph_or_section",
+      "order": 25,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S026",
+      "page": 16,
+      "type": "paragraph_or_section",
+      "order": 26,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S027",
+      "page": 16,
+      "type": "paragraph_or_section",
+      "order": 27,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S028",
+      "page": 17,
+      "type": "paragraph_or_section",
+      "order": 28,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S029",
+      "page": 17,
+      "type": "paragraph_or_section",
+      "order": 29,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S030",
+      "page": 17,
+      "type": "paragraph_or_section",
+      "order": 30,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S031",
+      "page": 17,
+      "type": "paragraph_or_section",
+      "order": 31,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S032",
+      "page": 17,
+      "type": "paragraph_or_section",
+      "order": 32,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S033",
+      "page": 18,
+      "type": "paragraph_or_section",
+      "order": 33,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S034",
+      "page": 18,
+      "type": "paragraph_or_section",
+      "order": 34,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S035",
+      "page": 18,
+      "type": "paragraph_or_section",
+      "order": 35,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S036",
+      "page": 19,
+      "type": "paragraph_or_section",
+      "order": 36,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S037",
+      "page": 20,
+      "type": "paragraph_or_section",
+      "order": 37,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S038",
+      "page": 21,
+      "type": "paragraph_or_section",
+      "order": 38,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S039",
+      "page": 21,
+      "type": "paragraph_or_section",
+      "order": 39,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S040",
+      "page": 22,
+      "type": "paragraph_or_section",
+      "order": 40,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S041",
+      "page": 23,
+      "type": "paragraph_or_section",
+      "order": 41,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S042",
+      "page": 23,
+      "type": "paragraph_or_section",
+      "order": 42,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S043",
+      "page": 24,
+      "type": "paragraph_or_section",
+      "order": 43,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S044",
+      "page": 24,
+      "type": "paragraph_or_section",
+      "order": 44,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S045",
+      "page": 24,
+      "type": "paragraph_or_section",
+      "order": 45,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S046",
+      "page": 25,
+      "type": "paragraph_or_section",
+      "order": 46,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S047",
+      "page": 26,
+      "type": "paragraph_or_section",
+      "order": 47,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S050",
+      "page": 28,
+      "type": "paragraph_or_section",
+      "order": 48,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S051",
+      "page": 29,
+      "type": "paragraph_or_section",
+      "order": 49,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S052",
+      "page": 30,
+      "type": "paragraph_or_section",
+      "order": 50,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S053",
+      "page": 31,
+      "type": "paragraph_or_section",
+      "order": 51,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S054",
+      "page": 32,
+      "type": "paragraph_or_section",
+      "order": 52,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S055",
+      "page": 32,
+      "type": "paragraph_or_section",
+      "order": 53,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S056",
+      "page": 32,
+      "type": "paragraph_or_section",
+      "order": 54,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S057",
+      "page": 33,
+      "type": "paragraph_or_section",
+      "order": 55,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S058",
+      "page": 33,
+      "type": "paragraph_or_section",
+      "order": 56,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S059",
+      "page": 33,
+      "type": "paragraph_or_section",
+      "order": 57,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S048",
+      "page": 27,
+      "type": "paragraph_or_section",
+      "order": 58,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S049",
+      "page": 28,
+      "type": "paragraph_or_section",
+      "order": 59,
+      "original_text": "",
+      "translation": "",
+      "confidence": "high",
+      "refs": []
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "block_ids": [
+        "S001",
+        "S002"
+      ]
+    },
+    {
+      "page": 2,
+      "block_ids": [
+        "S003",
+        "S004"
+      ]
+    },
+    {
+      "page": 3,
+      "block_ids": [
+        "S005",
+        "S006"
+      ]
+    },
+    {
+      "page": 4,
+      "block_ids": [
+        "S007",
+        "S008"
+      ]
+    },
+    {
+      "page": 5,
+      "block_ids": [
+        "S009"
+      ]
+    },
+    {
+      "page": 6,
+      "block_ids": [
+        "S010"
+      ]
+    },
+    {
+      "page": 7,
+      "block_ids": [
+        "S011"
+      ]
+    },
+    {
+      "page": 8,
+      "block_ids": [
+        "S012",
+        "S013",
+        "S014",
+        "S015",
+        "S016"
+      ]
+    },
+    {
+      "page": 9,
+      "block_ids": [
+        "S017"
+      ]
+    },
+    {
+      "page": 10,
+      "block_ids": [
+        "S018",
+        "S019"
+      ]
+    },
+    {
+      "page": 12,
+      "block_ids": [
+        "S020"
+      ]
+    },
+    {
+      "page": 13,
+      "block_ids": [
+        "S021"
+      ]
+    },
+    {
+      "page": 14,
+      "block_ids": [
+        "S022",
+        "S023"
+      ]
+    },
+    {
+      "page": 15,
+      "block_ids": [
+        "S024"
+      ]
+    },
+    {
+      "page": 16,
+      "block_ids": [
+        "S025",
+        "S026",
+        "S027"
+      ]
+    },
+    {
+      "page": 17,
+      "block_ids": [
+        "S028",
+        "S029",
+        "S030",
+        "S031",
+        "S032"
+      ]
+    },
+    {
+      "page": 18,
+      "block_ids": [
+        "S033",
+        "S034",
+        "S035"
+      ]
+    },
+    {
+      "page": 19,
+      "block_ids": [
+        "S036"
+      ]
+    },
+    {
+      "page": 20,
+      "block_ids": [
+        "S037"
+      ]
+    },
+    {
+      "page": 21,
+      "block_ids": [
+        "S038",
+        "S039"
+      ]
+    },
+    {
+      "page": 22,
+      "block_ids": [
+        "S040"
+      ]
+    },
+    {
+      "page": 23,
+      "block_ids": [
+        "S041",
+        "S042"
+      ]
+    },
+    {
+      "page": 24,
+      "block_ids": [
+        "S043",
+        "S044",
+        "S045"
+      ]
+    },
+    {
+      "page": 25,
+      "block_ids": [
+        "S046"
+      ]
+    },
+    {
+      "page": 26,
+      "block_ids": [
+        "S047"
+      ]
+    },
+    {
+      "page": 27,
+      "block_ids": [
+        "S048"
+      ]
+    },
+    {
+      "page": 28,
+      "block_ids": [
+        "S050",
+        "S049"
+      ]
+    },
+    {
+      "page": 29,
+      "block_ids": [
+        "S051"
+      ]
+    },
+    {
+      "page": 30,
+      "block_ids": [
+        "S052"
+      ]
+    },
+    {
+      "page": 31,
+      "block_ids": [
+        "S053"
+      ]
+    },
+    {
+      "page": 32,
+      "block_ids": [
+        "S054",
+        "S055",
+        "S056"
+      ]
+    },
+    {
+      "page": 33,
+      "block_ids": [
+        "S057",
+        "S058",
+        "S059"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "F001",
+      "page": 2,
+      "caption_id": "C001",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 1 图 1"
+    },
+    {
+      "id": "F002",
+      "page": 4,
+      "caption_id": "C002",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 2 图 2"
+    },
+    {
+      "id": "F003",
+      "page": 5,
+      "caption_id": "C003",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 3 图 3"
+    },
+    {
+      "id": "F004",
+      "page": 11,
+      "caption_id": "C004",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 4 图 4"
+    },
+    {
+      "id": "F005",
+      "page": 12,
+      "caption_id": "C005",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 5 图 5"
+    },
+    {
+      "id": "F006",
+      "page": 14,
+      "caption_id": "C006",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 6 图 6"
+    },
+    {
+      "id": "F007",
+      "page": 15,
+      "caption_id": "C007",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 7 图 7"
+    },
+    {
+      "id": "F008",
+      "page": 16,
+      "caption_id": "C008",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 8 图 8"
+    },
+    {
+      "id": "F009",
+      "page": 18,
+      "caption_id": "C009",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 9 图 9"
+    },
+    {
+      "id": "F010",
+      "page": 18,
+      "caption_id": "C010",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 10 图 10"
+    },
+    {
+      "id": "F011",
+      "page": 19,
+      "caption_id": "C011",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 11 图 11"
+    },
+    {
+      "id": "F012",
+      "page": 21,
+      "caption_id": "C012",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 12 图 12"
+    },
+    {
+      "id": "F013",
+      "page": 22,
+      "caption_id": "C013",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 13 图 13"
+    },
+    {
+      "id": "F014",
+      "page": 24,
+      "caption_id": "C014",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 14 图 14"
+    },
+    {
+      "id": "F015",
+      "page": 27,
+      "caption_id": "C015",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 15 图 15"
+    },
+    {
+      "id": "F016",
+      "page": 28,
+      "caption_id": "C016",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 16 图 16"
+    },
+    {
+      "id": "F017",
+      "page": 29,
+      "caption_id": "C017",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 17 图 17"
+    },
+    {
+      "id": "F018",
+      "page": 30,
+      "caption_id": "C018",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 18 图 18"
+    },
+    {
+      "id": "F019",
+      "page": 32,
+      "caption_id": "C019",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 19 图 19"
+    },
+    {
+      "id": "F020",
+      "page": 33,
+      "caption_id": "C020",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 20 图 20"
+    },
+    {
+      "id": "F021",
+      "page": 33,
+      "caption_id": "C021",
+      "image_path": "",
+      "bbox": [],
+      "placement_hint": "near_first_mention",
+      "placed_after": "",
+      "alt_text": "Fig. 21 图 21"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Integrated Sensing and Communications",
+      "translation": "通信感知一体化",
+      "note": "ISAC，简称通感一体化"
+    },
+    {
+      "term": "beamforming",
+      "translation": "波束成形",
+      "note": "与 precoding 区分"
+    },
+    {
+      "term": "precoding",
+      "translation": "预编码",
+      "note": "发射端空间处理"
+    },
+    {
+      "term": "coherent transmission",
+      "translation": "相干传输",
+      "note": "节点间时间和载波相位关系校准"
+    },
+    {
+      "term": "coordination gain",
+      "translation": "协同增益",
+      "note": "感知和通信相互辅助带来的收益"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "ppt_to_md.py",
+  "conversion_type": "pptx",
+  "source": {
+    "path": "D:/辅修毕设/组会ppt/第二次组会汇报_协作通感一体化.pptx",
+    "name": "第二次组会汇报_协作通感一体化.pptx",
+    "suffix": ".pptx",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 2039790
+  },
+  "outputs": {
+    "markdown": "readback_final.md",
+    "asset_dir": "",
+    "image_manifest": "",
+    "image_count": 0
+  },
+  "markdown": {
+    "line_count": 271,
+    "char_count": 1731,
+    "heading_count": 9,
+    "table_count": 0,
+    "image_ref_count": 0,
+    "link_count": 0
+  },
+  "warnings": []
+}

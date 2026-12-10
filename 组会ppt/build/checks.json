@@ -1,0 +1,59 @@
+{
+  "format": "pptx",
+  "verdict": "pass",
+  "checks": [
+    {
+      "id": "package",
+      "status": "pass"
+    },
+    {
+      "id": "contains",
+      "status": "pass",
+      "text": "\u7b2c\u4e00\u6b21\u7ec4\u4f1a\u6c47\u62a5"
+    },
+    {
+      "id": "contains",
+      "status": "pass",
+      "text": "\u672c\u5468\u76ee\u6807"
+    },
+    {
+      "id": "contains",
+      "status": "pass",
+      "text": "\u8bfb\u51fa\u7684\u9aa8\u67b6"
+    },
+    {
+      "id": "contains",
+      "status": "pass",
+      "text": "\u6298\u4e2d\u5fc5\u987b\u91cf\u5316"
+    },
+    {
+      "id": "contains",
+      "status": "pass",
+      "text": "\u4e94\u6b65\u5b9e\u73b0\u8def\u7ebf"
+    },
+    {
+      "id": "contains",
+      "status": "pass",
+      "text": "\u4e0b\u4e00\u9636\u6bb5"
+    },
+    {
+      "id": "contains",
+      "status": "pass",
+      "text": "\u6073\u8bf7\u6279\u8bc4\u6307\u6b63"
+    },
+    {
+      "id": "contains",
+      "status": "pass",
+      "text": "\u878d\u5408\u589e\u76ca"
+    },
+    {
+      "id": "count",
+      "status": "pass",
+      "expected": 7,
+      "actual": 7
+    }
+  ],
+  "summary": {
+    "slides": 7
+  }
+}

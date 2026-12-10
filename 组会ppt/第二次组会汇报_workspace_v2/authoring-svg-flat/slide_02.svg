@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;OPPOSans R&quot;, sans-serif"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="layout-shape-10" data-pptx-object="shape" data-pptx-frame="0 75 1280 0" data-pptx-prst="line" data-pptx-source-ref="layout:10" data-pptx-semantic-object="shape">
+<path d="M 0 75 L 1280 75" stroke-width="3.33333" stroke="#003F88" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="layout-shape-13" data-pptx-object="picture" data-pptx-frame="18.6 15.33 170.07 53.66" data-pptx-source-ref="layout:13">
+<image data-pptx-object="picture" data-pptx-frame="18.6 15.33 170.07 53.66" href="../images/image1.png" x="18.6" y="15.33" width="170.07" height="53.66" preserveAspectRatio="none" />
+</g>
+<g id="shape-2" data-pptx-object="shape" data-pptx-frame="345.33 0 214 67.47" data-pptx-geometry-kind="custom" transform="translate(452.33 33.74) scale(-1 -1) translate(-452.33 -33.74)" data-pptx-source-ref="slide:2" data-pptx-semantic-object="shape">
+<path d="M 559.33 67.47 L 345.33 67.47 L 347.12 63.53 C 353.52 47.35 357.56 29.14 362.33 16.4 C 365.85 8.38 372.57 0.45 389.78 0 L 416.2 0 L 488.46 0 L 514.89 0 C 533.34 0.22 538.82 8.38 542.33 16.4 C 547.11 29.14 551.15 47.35 557.54 63.53 Z" data-pptx-part="geometry" fill="#003F88" stroke-width="1.33333" stroke="none" />
+
+</g>
+<g id="shape-4" data-pptx-object="shape" data-pptx-frame="373.63 12.06 149.85 48.47" data-pptx-prst="rect" data-pptx-source-ref="slide:4" data-pptx-semantic-object="shape">
+<path d="M 373.63 12.06 L 523.48 12.06 L 523.48 60.53 L 373.63 60.53 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="448.55" y="47.52304462" text-anchor="middle" xml:space="preserve" font-family="微软雅黑" font-size="32" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-style="normal" text-decoration="none">本周目标</tspan></text>
+</g>
+<g id="shape-5" data-pptx-object="shape" data-pptx-frame="599.07 12.06 149.85 48.47" data-pptx-prst="rect" data-pptx-source-ref="slide:5" data-pptx-semantic-object="shape">
+<path d="M 599.07 12.06 L 748.92 12.06 L 748.92 60.53 L 599.07 60.53 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="673.99" y="47.52304462" text-anchor="middle" xml:space="preserve" font-family="微软雅黑" font-size="32" fill="#595959" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-style="normal" text-decoration="none">具体工作</tspan></text>
+</g>
+<g id="shape-6" data-pptx-object="shape" data-pptx-frame="824.51 12.06 149.85 48.47" data-pptx-prst="rect" data-pptx-source-ref="slide:6" data-pptx-semantic-object="shape">
+<path d="M 824.51 12.06 L 974.36 12.06 L 974.36 60.53 L 824.51 60.53 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="899.43" y="47.52304462" text-anchor="middle" xml:space="preserve" font-family="微软雅黑" font-size="32" fill="#595959" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-style="normal" text-decoration="none">计划</tspan></text>
+</g>
+<g id="shape-7" data-pptx-object="shape" data-pptx-frame="562.92 22.82 0 27.54" data-pptx-prst="line" data-pptx-source-ref="slide:7" data-pptx-semantic-object="shape">
+<path d="M 562.92 22.82 L 562.92 50.36" stroke-width="2" stroke="#D9D9D9" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-8" data-pptx-object="shape" data-pptx-frame="785.61 22.82 0 27.54" data-pptx-prst="line" data-pptx-source-ref="slide:8" data-pptx-semantic-object="shape">
+<path d="M 785.61 22.82 L 785.61 50.36" stroke-width="2" stroke="#D9D9D9" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="page-title" data-pptx-bounds="58 98 1164 58"><rect x="60" y="104" width="8" height="43" fill="#003F88" stroke="none" stroke-width="1.0" /><text x="88" y="138" font-family="微软雅黑" font-size="33" font-weight="bold" fill="#0B3566" text-anchor="start">本周目标：把综述后半部分和波束成形基础串起来</text></g><g id="goal-1" data-pptx-bounds="82 190 1116 108"><rect x="82" y="190" width="1116" height="108" fill="#F5F8FC" stroke="#D8E2EE" stroke-width="1.5" rx="12" ry="12" /><text x="120" y="256" font-family="微软雅黑" font-size="28" font-weight="bold" fill="#2D6EB4" text-anchor="start">01</text><text x="220" y="243" font-family="微软雅黑" font-size="24" font-weight="bold" fill="#0B3566" text-anchor="start">综述深化</text><text x="220" y="272" font-family="微软雅黑" font-size="19" font-weight="normal" fill="#2F3B47" text-anchor="start">读完波形设计、接收处理与网络化感知相关章节</text></g><g id="goal-2" data-pptx-bounds="82 325 1116 108"><rect x="82" y="325" width="1116" height="108" fill="#F5F8FC" stroke="#D8E2EE" stroke-width="1.5" rx="12" ry="12" /><text x="120" y="391" font-family="微软雅黑" font-size="28" font-weight="bold" fill="#2D6EB4" text-anchor="start">02</text><text x="220" y="378" font-family="微软雅黑" font-size="24" font-weight="bold" fill="#0B3566" text-anchor="start">基础补齐</text><text x="220" y="407" font-family="微软雅黑" font-size="19" font-weight="normal" fill="#2F3B47" text-anchor="start">理解下行信号、阵列导向矢量、波束权重和 SINR</text></g><g id="goal-3" data-pptx-bounds="82 460 1116 108"><rect x="82" y="460" width="1116" height="108" fill="#F5F8FC" stroke="#D8E2EE" stroke-width="1.5" rx="12" ry="12" /><text x="120" y="526" font-family="微软雅黑" font-size="28" font-weight="bold" fill="#2D6EB4" text-anchor="start">03</text><text x="220" y="513" font-family="微软雅黑" font-size="24" font-weight="bold" fill="#0B3566" text-anchor="start">建模准备</text><text x="220" y="542" font-family="微软雅黑" font-size="19" font-weight="normal" fill="#2F3B47" text-anchor="start">形成 MRT、ZF 与零空间投影的可比较基线</text></g><g id="goal-note" data-pptx-bounds="82 595 1116 42"><rect x="82" y="595" width="1116" height="42" fill="#EAF2FB" stroke="none" stroke-width="0" rx="10" ry="10" /><text x="108" y="622" font-family="微软雅黑" font-size="19" font-weight="bold" fill="#124B83" text-anchor="start">本次重点  先把“为什么这样设计”讲清楚，再进入仿真。</text></g><g id="page-footer" data-pptx-bounds="80 664 1120 42" data-pptx-role="footer"><line x1="82" y1="665" x2="1198" y2="665" stroke="#D5DEE8" stroke-width="1.2" /><text x="1200" y="695" font-family="微软雅黑" font-size="15" font-weight="normal" fill="#6F7D8A" text-anchor="end">02 / 08</text></g>
+</svg>

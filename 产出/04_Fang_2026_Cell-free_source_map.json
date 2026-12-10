@@ -1,0 +1,662 @@
+{
+  "title": "面向Cell-free架构的联合通信感知一体化波束成形与接入点匹配优化",
+  "english_title": "Cell-Free Joint Beamforming and AP-User/Target Association Optimization for Integrated Sensing and Communication",
+  "authors": [
+    "方志玉",
+    "夏晓晨",
+    "许魁",
+    "魏琛",
+    "谢威",
+    "叶子绿"
+  ],
+  "venue": "电子与信息学报, 2026, 48(5): 2178-2187",
+  "doi": "10.11999/JEIT250574",
+  "source_pdf": "文献/面向Cell-free架构的联合通信感知一体化波束成形与接入点匹配优化.pdf",
+  "paper_type": "方法研究论文",
+  "language_pair": [
+    "zh",
+    "en"
+  ],
+  "reader_markdown": "产出/04_Fang_2026_Cell-free_联合波束成形与AP匹配_中英对照全文翻译与解读.md",
+  "assets_dir": "产出/cellfree_assets",
+  "blocks": [
+    {
+      "id": "S001",
+      "kind": "body",
+      "pages": [
+        1,
+        9,
+        10
+      ],
+      "heading": "来源 p.1、p.9–10 S001",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S002",
+      "kind": "body",
+      "pages": [
+        1
+      ],
+      "heading": "来源 p.1 S002",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S003",
+      "kind": "body",
+      "pages": [
+        1
+      ],
+      "heading": "来源 p.1 S003",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S004",
+      "kind": "body",
+      "pages": [
+        1
+      ],
+      "heading": "来源 p.1 S004",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "C001",
+      "kind": "figure",
+      "pages": [],
+      "heading": "Fig. 1 系统模型图",
+      "formula_tags": [],
+      "has_original": false,
+      "has_english": false,
+      "has_explanation": false
+    },
+    {
+      "id": "S005",
+      "kind": "body",
+      "pages": [
+        2
+      ],
+      "heading": "来源 p.2 S005",
+      "formula_tags": [
+        "1",
+        "1"
+      ],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S006",
+      "kind": "body",
+      "pages": [
+        2
+      ],
+      "heading": "来源 p.2 S006",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S007",
+      "kind": "body",
+      "pages": [
+        2
+      ],
+      "heading": "来源 p.2 S007",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S008",
+      "kind": "body",
+      "pages": [
+        2
+      ],
+      "heading": "来源 p.2 S008",
+      "formula_tags": [
+        "2",
+        "2"
+      ],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S009",
+      "kind": "body",
+      "pages": [
+        2
+      ],
+      "heading": "来源 p.2 S009",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S010",
+      "kind": "body",
+      "pages": [
+        2
+      ],
+      "heading": "来源 p.2 S010",
+      "formula_tags": [
+        "3",
+        "3"
+      ],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S011",
+      "kind": "body",
+      "pages": [
+        2
+      ],
+      "heading": "来源 p.2 S011",
+      "formula_tags": [
+        "4",
+        "4"
+      ],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S012",
+      "kind": "body",
+      "pages": [
+        2
+      ],
+      "heading": "来源 p.2 S012",
+      "formula_tags": [
+        "5",
+        "6",
+        "5",
+        "6"
+      ],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": false
+    },
+    {
+      "id": "S013",
+      "kind": "body",
+      "pages": [
+        3
+      ],
+      "heading": "来源 p.3 S013",
+      "formula_tags": [
+        "7",
+        "8",
+        "7",
+        "8"
+      ],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S014",
+      "kind": "body",
+      "pages": [
+        3
+      ],
+      "heading": "来源 p.3 S014",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "C002",
+      "kind": "figure",
+      "pages": [],
+      "heading": "Fig. 2 AP 匹配优化流程图",
+      "formula_tags": [],
+      "has_original": false,
+      "has_english": false,
+      "has_explanation": false
+    },
+    {
+      "id": "S015",
+      "kind": "body",
+      "pages": [
+        3
+      ],
+      "heading": "来源 p.3 S015",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S016",
+      "kind": "body",
+      "pages": [
+        3
+      ],
+      "heading": "来源 p.3 S016",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "C003",
+      "kind": "figure",
+      "pages": [],
+      "heading": "Fig. 3 深度神经网络",
+      "formula_tags": [],
+      "has_original": false,
+      "has_english": false,
+      "has_explanation": false
+    },
+    {
+      "id": "S017",
+      "kind": "body",
+      "pages": [
+        3
+      ],
+      "heading": "来源 p.3 S017",
+      "formula_tags": [
+        "9",
+        "9"
+      ],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S018",
+      "kind": "body",
+      "pages": [
+        3
+      ],
+      "heading": "来源 p.3 S018",
+      "formula_tags": [
+        "10",
+        "10"
+      ],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S019",
+      "kind": "body",
+      "pages": [
+        3,
+        4
+      ],
+      "heading": "来源 p.3–4 S019",
+      "formula_tags": [
+        "11",
+        "11"
+      ],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S020",
+      "kind": "body",
+      "pages": [
+        4
+      ],
+      "heading": "来源 p.4 S020",
+      "formula_tags": [
+        "12",
+        "12"
+      ],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S021",
+      "kind": "body",
+      "pages": [
+        4
+      ],
+      "heading": "来源 p.4 S021",
+      "formula_tags": [
+        "13",
+        "13"
+      ],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S022",
+      "kind": "body",
+      "pages": [
+        4
+      ],
+      "heading": "来源 p.4 S022",
+      "formula_tags": [
+        "14",
+        "15",
+        "14",
+        "15"
+      ],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S023",
+      "kind": "body",
+      "pages": [
+        4,
+        5
+      ],
+      "heading": "来源 p.4–5 S023",
+      "formula_tags": [
+        "16",
+        "16"
+      ],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S024",
+      "kind": "body",
+      "pages": [
+        4,
+        5
+      ],
+      "heading": "来源 p.4–5 S024",
+      "formula_tags": [
+        "17–18"
+      ],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S025",
+      "kind": "body",
+      "pages": [
+        4,
+        5
+      ],
+      "heading": "来源 p.4–5 S025",
+      "formula_tags": [
+        "19",
+        "19"
+      ],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S026",
+      "kind": "body",
+      "pages": [
+        5
+      ],
+      "heading": "来源 p.5 S026",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S027",
+      "kind": "body",
+      "pages": [],
+      "heading": "算法 1 的中文转述",
+      "formula_tags": [],
+      "has_original": false,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S028",
+      "kind": "body",
+      "pages": [
+        5
+      ],
+      "heading": "来源 p.5 S028",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "C004",
+      "kind": "figure",
+      "pages": [],
+      "heading": "Fig. 4 协作簇模型",
+      "formula_tags": [],
+      "has_original": false,
+      "has_english": false,
+      "has_explanation": false
+    },
+    {
+      "id": "S029",
+      "kind": "body",
+      "pages": [
+        5
+      ],
+      "heading": "3.3.1 遗传编码，来源 p.5 S029",
+      "formula_tags": [
+        "20",
+        "20"
+      ],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S030",
+      "kind": "body",
+      "pages": [
+        5
+      ],
+      "heading": "来源 p.5 S030",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S031",
+      "kind": "body",
+      "pages": [
+        6
+      ],
+      "heading": "来源 p.6 S031",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S032",
+      "kind": "body",
+      "pages": [
+        6
+      ],
+      "heading": "来源 p.6 S032",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "C005",
+      "kind": "figure",
+      "pages": [],
+      "heading": "Fig. 5、Fig. 6 遗传算法流程和两点交叉",
+      "formula_tags": [],
+      "has_original": false,
+      "has_english": false,
+      "has_explanation": false
+    },
+    {
+      "id": "S033",
+      "kind": "body",
+      "pages": [
+        6
+      ],
+      "heading": "来源 p.6 S033",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "T001",
+      "kind": "table",
+      "pages": [],
+      "heading": "Table 1 满意度模型的仿真参数",
+      "formula_tags": [],
+      "has_original": false,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S034",
+      "kind": "body",
+      "pages": [
+        6
+      ],
+      "heading": "来源 p.6 S034",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S035",
+      "kind": "body",
+      "pages": [
+        6,
+        7
+      ],
+      "heading": "来源 p.6–7 S035",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "C006",
+      "kind": "figure",
+      "pages": [],
+      "heading": "Fig. 7 不同发射功率下的综合满意度",
+      "formula_tags": [],
+      "has_original": false,
+      "has_english": false,
+      "has_explanation": false
+    },
+    {
+      "id": "S036",
+      "kind": "body",
+      "pages": [
+        7
+      ],
+      "heading": "来源 p.7 S036",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "C007",
+      "kind": "figure",
+      "pages": [],
+      "heading": "Fig. 8 发射功率 40 dBm 下低空目标的满意度最大值与最小值差异",
+      "formula_tags": [],
+      "has_original": false,
+      "has_english": false,
+      "has_explanation": false
+    },
+    {
+      "id": "S037",
+      "kind": "body",
+      "pages": [
+        7
+      ],
+      "heading": "来源 p.7 S037",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "C008",
+      "kind": "figure",
+      "pages": [],
+      "heading": "Fig. 9 发射功率 40 dBm 下低空目标的通信与感知性能对比",
+      "formula_tags": [],
+      "has_original": false,
+      "has_english": false,
+      "has_explanation": false
+    },
+    {
+      "id": "S038",
+      "kind": "body",
+      "pages": [
+        7,
+        8
+      ],
+      "heading": "来源 p.7–8 S038",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "C009",
+      "kind": "figure",
+      "pages": [],
+      "heading": "Fig. 10 GA 迭代",
+      "formula_tags": [],
+      "has_original": false,
+      "has_english": false,
+      "has_explanation": false
+    },
+    {
+      "id": "T002",
+      "kind": "table",
+      "pages": [],
+      "heading": "Table 2 遗传算法参数",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    },
+    {
+      "id": "S039",
+      "kind": "body",
+      "pages": [
+        7,
+        8
+      ],
+      "heading": "来源 p.7–8 S039",
+      "formula_tags": [],
+      "has_original": true,
+      "has_english": true,
+      "has_explanation": true
+    }
+  ]
+}

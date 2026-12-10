@@ -1,0 +1,309 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "target": "D:\\辅修毕设\\组会ppt\\第二次组会汇报_workspace_v2",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "43781707720f6d053bd8f8bf14b40a824c4fadefba4f436c663456743ea54321",
+    "file_count": 10,
+    "files": [
+      {
+        "file": "authoring-svg-flat/basics.svg",
+        "sha256": "5fb5439e6b35050b081b38a4eeba87f3a8cbc18c83bb4c8825ee2b4494885bc6"
+      },
+      {
+        "file": "authoring-svg-flat/beam_baselines.svg",
+        "sha256": "7843b5691b7967483a7200a6c1232c42a6b7fb78c001b39fa00c489760ed9541"
+      },
+      {
+        "file": "authoring-svg-flat/beam_model.svg",
+        "sha256": "cc52dac69bf79a4c09948b244beb47b8b38a0158f22e267b83b977eb63abfc73"
+      },
+      {
+        "file": "authoring-svg-flat/next_plan.svg",
+        "sha256": "6b1b96e1a0a4a8859a2bd990f2dab095144dfb682f7cc20ee5a187e7868c8c3d"
+      },
+      {
+        "file": "authoring-svg-flat/slide_01.svg",
+        "sha256": "429aee08d63793ab827e566f451fb43890a2daadda8ce77312dfdf7d7004b8d1"
+      },
+      {
+        "file": "authoring-svg-flat/slide_02.svg",
+        "sha256": "1b08a6c1f757eadf88f56e250cfd85d33d819a9421b241f9277f0f0954554216"
+      },
+      {
+        "file": "authoring-svg-flat/slide_03.svg",
+        "sha256": "d8e9efd01f38ad083a18f0ac116c84242e9ce57fff304e686e483edfc1e22026"
+      },
+      {
+        "file": "authoring-svg-flat/slide_04.svg",
+        "sha256": "4cf241d48e4bb2b5a459746d4e8806d77771034378fa24a695ef48e6fa96fd5e"
+      },
+      {
+        "file": "authoring-svg-flat/slide_05.svg",
+        "sha256": "be762d9a32c472dc720d08e207a40397f94ed4da1b54c13b86bb77548bfeda9e"
+      },
+      {
+        "file": "page_plan.json",
+        "sha256": "06991e3fb1a3707a6c8ecca2e58c3171ea203d8321f71641a214e0d0b6bbc313"
+      }
+    ]
+  },
+  "summary": {
+    "total": 8,
+    "passed": 8,
+    "warnings": 0,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 0,
+      "issues": []
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {},
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 0,
+    "totals": {
+      "text_elements": 0,
+      "image_placements": 0,
+      "icons": 0,
+      "svg_geometry_elements": 0,
+      "preset_shapes": 0,
+      "page_frame_elements": 0,
+      "marker_uses": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 0,
+      "icons": 0,
+      "presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": null,
+    "geometry_elements": {},
+    "preset_names": {},
+    "native_objects": {},
+    "image_page_max_frame_share_range": []
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "slide_01.svg",
+      "path": "D:\\辅修毕设\\组会ppt\\第二次组会汇报_workspace_v2\\authoring-svg-flat\\slide_01.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 1,
+        "source_slide": 1,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 4,
+        "fonts": [
+          "微软雅黑"
+        ],
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 1,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "429aee08d63793ab827e566f451fb43890a2daadda8ce77312dfdf7d7004b8d1"
+    },
+    {
+      "file": "slide_02.svg",
+      "path": "D:\\辅修毕设\\组会ppt\\第二次组会汇报_workspace_v2\\authoring-svg-flat\\slide_02.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 2,
+        "source_slide": 2,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 15,
+        "fonts": [
+          "微软雅黑"
+        ],
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 0,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "1b08a6c1f757eadf88f56e250cfd85d33d819a9421b241f9277f0f0954554216"
+    },
+    {
+      "file": "slide_03.svg",
+      "path": "D:\\辅修毕设\\组会ppt\\第二次组会汇报_workspace_v2\\authoring-svg-flat\\slide_03.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 3,
+        "source_slide": 3,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 15,
+        "fonts": [
+          "微软雅黑"
+        ],
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 0,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "d8e9efd01f38ad083a18f0ac116c84242e9ce57fff304e686e483edfc1e22026"
+    },
+    {
+      "file": "beam_model.svg",
+      "path": "D:\\辅修毕设\\组会ppt\\第二次组会汇报_workspace_v2\\authoring-svg-flat\\beam_model.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 4,
+        "source_slide": 3,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 33,
+        "fonts": [
+          "微软雅黑"
+        ],
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 0,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "cc52dac69bf79a4c09948b244beb47b8b38a0158f22e267b83b977eb63abfc73"
+    },
+    {
+      "file": "beam_baselines.svg",
+      "path": "D:\\辅修毕设\\组会ppt\\第二次组会汇报_workspace_v2\\authoring-svg-flat\\beam_baselines.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 5,
+        "source_slide": 3,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 18,
+        "fonts": [
+          "微软雅黑"
+        ],
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 0,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "7843b5691b7967483a7200a6c1232c42a6b7fb78c001b39fa00c489760ed9541"
+    },
+    {
+      "file": "basics.svg",
+      "path": "D:\\辅修毕设\\组会ppt\\第二次组会汇报_workspace_v2\\authoring-svg-flat\\basics.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 6,
+        "source_slide": 4,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 23,
+        "fonts": [
+          "微软雅黑"
+        ],
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 0,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "5fb5439e6b35050b081b38a4eeba87f3a8cbc18c83bb4c8825ee2b4494885bc6"
+    },
+    {
+      "file": "next_plan.svg",
+      "path": "D:\\辅修毕设\\组会ppt\\第二次组会汇报_workspace_v2\\authoring-svg-flat\\next_plan.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 7,
+        "source_slide": 4,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 16,
+        "fonts": [
+          "微软雅黑"
+        ],
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 0,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "6b1b96e1a0a4a8859a2bd990f2dab095144dfb682f7cc20ee5a187e7868c8c3d"
+    },
+    {
+      "file": "slide_05.svg",
+      "path": "D:\\辅修毕设\\组会ppt\\第二次组会汇报_workspace_v2\\authoring-svg-flat\\slide_05.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 8,
+        "source_slide": 5,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 1,
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 2,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "be762d9a32c472dc720d08e207a40397f94ed4da1b54c13b86bb77548bfeda9e"
+    }
+  ]
+}

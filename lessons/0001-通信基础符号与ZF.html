@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>通信基础符号与 ZF 波束成形</title>
+  <link rel="stylesheet" href="../assets/lesson.css">
+</head>
+<body>
+  <main class="page">
+    <p class="eyebrow">通信感知一体化毕设 · 第 1 课</p>
+    <h1>从 h、P<sub>c</sub> 到 ZF 的一条完整链路</h1>
+    <p class="lead">这一课只解决一个问题：当你看到 <code>y = √P<sub>c</sub>hs+n</code>、<code>a(θ)</code>、<code>W=Hᴴ(HHᴴ)⁻¹</code> 时，能说清楚每个量是什么、为什么这样计算。</p>
+
+    <section class="card accent">
+      <h2>先记住四句话</h2>
+      <ol>
+        <li><strong>s</strong> 是要传的数据，<strong>h/H</strong> 是无线传播环境，<strong>w/W</strong> 是我们主动设计的天线权重。</li>
+        <li><strong>P<sub>c</sub></strong> 通常表示通信功率，但必须结合信号模型判断它是单流功率、用户功率还是总功率。</li>
+        <li><strong>a(θ)</strong> 只描述某个方向在阵列上造成的相位排列；它不是数据，也不是功率。</li>
+        <li><strong>ZF</strong> 让自己的信号保留，让发给其他用户的信号在本用户处变成零。</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>1. 单天线：h 是传播环境的复数描述</h2>
+      <p><code>y = √P<sub>c</sub>hs+n</code> 中，<code>s</code> 是发射符号，<code>h=|h|e<sup>jφ</sup></code> 是信道，<code>n</code> 是噪声。<code>|h|</code> 表示幅度衰减，<code>φ</code> 表示相位旋转。</p>
+      <p>若 <code>E|s|²=1</code>，则发射功率为 <code>E|√P<sub>c</sub>s|²=P<sub>c</sub></code>，接收有用信号功率为 <code>P<sub>c</sub>|h|²</code>。</p>
+    </section>
+
+    <section>
+      <h2>2. 多天线：w 是“每根天线怎么发”</h2>
+      <p>把各天线的信道组成列向量 <code>h</code>，把各天线的权重组成 <code>w</code>：</p>
+      <p class="equation">x = ws，　y = hᴴws+n</p>
+      <p>最大化 <code>|hᴴw|²</code> 且满足 <code>||w||²≤P<sub>c</sub></code>。由 Cauchy–Schwarz 不等式，<code>w</code> 与 <code>h</code> 同方向时达到最大值：</p>
+      <p class="equation">w<sub>MRT</sub> = √P<sub>c</sub> h / ||h||</p>
+      <p>这就是 MRT：各天线调整幅度和相位，让用户处的信号相长叠加。</p>
+    </section>
+
+    <section>
+      <h2>3. 导向矢量：方向对应的相位排列</h2>
+      <p>ULA 相邻阵元间距为 <code>d</code>，波长为 <code>λ</code>。来自方向 <code>θ</code> 的平面波在相邻阵元之间产生路程差 <code>d sinθ</code>，所以相位差是 <code>μ=2πd sinθ/λ</code>。</p>
+      <p class="equation">a(θ) = [1, e<sup>jμ</sup>, e<sup>j2μ</sup>, …, e<sup>j(N−1)μ</sup>]<sup>T</sup></p>
+      <p>若选 <code>w=a(θ₀)/√N</code>，则在 <code>θ₀</code> 方向每个阵元的相位恰好对齐，响应为 <code>√N</code>，功率增益为 <code>N</code>。</p>
+    </section>
+
+    <section>
+      <h2>4. 多用户：ZF 是在解 HW=I</h2>
+      <p>有 <code>K</code> 个用户时：</p>
+      <p class="equation">y = HWs+n，　H∈C<sup>K×N<sub>t</sub></sup>，　W∈C<sup>N<sub>t</sub>×K</sup></p>
+      <p>ZF 要求第 <code>k</code> 个波束在第 <code>k</code> 个用户处保留，在其他用户处为零：</p>
+      <p class="equation">HW = I<sub>K</sub></p>
+      <p>当 <code>H</code> 满行秩时，一组最小范数解为：</p>
+      <p class="equation">W<sub>0</sub> = Hᴴ(HHᴴ)<sup>−1</sup></p>
+      <p>验证只需左乘 <code>H</code>：<code>HW<sub>0</sub>=HHᴴ(HHᴴ)<sup>−1</sup>=I</code>。实际总功率还要检查 <code>||W||<sub>F</sub>²</code>，必要时再归一化。</p>
+    </section>
+
+    <section class="card question">
+      <h2>自测</h2>
+      <p>如果用户信道矩阵是 <code>H=[[1,1],[1,−1]]</code>，为什么第二个波束可以取 <code>w₂=[1,−1]<sup>T</sup>/2</code>？</p>
+      <details><summary>查看答案</summary><p>因为用户 1 的信道行向量是 <code>[1,1]</code>，有 <code>[1,1]w₂=0</code>；它在用户 2 处则保留非零响应。这正是 ZF 的“在其他用户处置零”。</p></details>
+    </section>
+
+    <p class="next">下一步：回到 <a href="../产出/03_通信与阵列信号基础推导.md">完整推导文档</a>，再学习 RZF、感知零空间投影和多节点拼接。</p>
+    <p class="note">如果某一步仍然像“公式跳出来了”，可以继续追问，我会把它拆成更小的数值例子。</p>
+  </main>
+</body>
+</html>

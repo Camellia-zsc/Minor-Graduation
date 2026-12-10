@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;OPPOSans R&quot;, sans-serif"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="layout-shape-10" data-pptx-object="shape" data-pptx-frame="0 75 1280 0" data-pptx-prst="line" data-pptx-source-ref="layout:10" data-pptx-semantic-object="shape">
+<path d="M 0 75 L 1280 75" stroke-width="3.33333" stroke="#003F88" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="layout-shape-13" data-pptx-object="picture" data-pptx-frame="18.6 15.33 170.07 53.66" data-pptx-source-ref="layout:13">
+<image data-pptx-object="picture" data-pptx-frame="18.6 15.33 170.07 53.66" href="../images/image1.png" x="18.6" y="15.33" width="170.07" height="53.66" preserveAspectRatio="none" />
+</g>
+<g id="shape-21" data-pptx-object="shape" data-pptx-frame="569.17 0 214 67.47" data-pptx-geometry-kind="custom" transform="translate(676.17 33.74) scale(-1 -1) translate(-676.17 -33.74)" data-pptx-source-ref="slide:21" data-pptx-semantic-object="shape">
+<path d="M 783.17 67.47 L 569.17 67.47 L 570.96 63.53 C 577.36 47.35 581.4 29.14 586.17 16.4 C 589.69 8.38 596.4 0.45 613.61 0 L 640.04 0 L 712.3 0 L 738.72 0 C 757.18 0.22 762.65 8.38 766.17 16.4 C 770.94 29.14 774.98 47.35 781.38 63.53 Z" data-pptx-part="geometry" fill="#003F88" stroke-width="1.33333" stroke="none" />
+
+</g>
+<g id="shape-23" data-pptx-object="shape" data-pptx-frame="373.63 12.06 149.85 48.47" data-pptx-prst="rect" data-pptx-source-ref="slide:23" data-pptx-semantic-object="shape">
+<path d="M 373.63 12.06 L 523.48 12.06 L 523.48 60.53 L 373.63 60.53 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="448.55" y="47.52304462" text-anchor="middle" xml:space="preserve" font-size="32" fill="#595959" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-style="normal" text-decoration="none">本周目标</tspan></text>
+</g>
+<g id="shape-26" data-pptx-object="shape" data-pptx-frame="599.07 12.06 149.85 48.47" data-pptx-prst="rect" data-pptx-source-ref="slide:26" data-pptx-semantic-object="shape">
+<path d="M 599.07 12.06 L 748.92 12.06 L 748.92 60.53 L 599.07 60.53 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="673.99" y="47.52304462" text-anchor="middle" xml:space="preserve" font-size="32" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-style="normal" text-decoration="none">具体工作</tspan></text>
+</g>
+<g id="shape-28" data-pptx-object="shape" data-pptx-frame="824.51 12.06 149.85 48.47" data-pptx-prst="rect" data-pptx-source-ref="slide:28" data-pptx-semantic-object="shape">
+<path d="M 824.51 12.06 L 974.36 12.06 L 974.36 60.53 L 824.51 60.53 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="899.43" y="47.52304462" text-anchor="middle" xml:space="preserve" font-size="32" fill="#595959" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-style="normal" text-decoration="none">计划</tspan></text>
+</g>
+<g id="shape-30" data-pptx-object="shape" data-pptx-frame="562.92 22.82 0 27.54" data-pptx-prst="line" data-pptx-source-ref="slide:30" data-pptx-semantic-object="shape">
+<path d="M 562.92 22.82 L 562.92 50.36" stroke-width="2" stroke="#D9D9D9" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-32" data-pptx-object="shape" data-pptx-frame="785.61 22.82 0 27.54" data-pptx-prst="line" data-pptx-source-ref="slide:32" data-pptx-semantic-object="shape">
+<path d="M 785.61 22.82 L 785.61 50.36" stroke-width="2" stroke="#D9D9D9" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="page-title" data-pptx-bounds="58 98 1164 58"><rect x="60" y="104" width="8" height="43" fill="#003F88" stroke="none" stroke-width="1.0" /><text x="88" y="138" font-family="微软雅黑" font-size="33" font-weight="bold" fill="#0B3566" text-anchor="start">综述剩余内容：从联合波形到网络化感知</text></g><g id="review-01" data-pptx-bounds="75 190 340 360"><rect x="75" y="190" width="340" height="360" fill="#FFFFFF" stroke="#D8E2EE" stroke-width="1.5" rx="14" ry="14" /><circle cx="120" cy="234" r="22" fill="#003F88" stroke="none" stroke-width="1.0" /><text x="120" y="242" font-family="微软雅黑" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">01</text><text x="105" y="286" font-family="微软雅黑" font-size="23" font-weight="bold" fill="#0B3566" text-anchor="start">波形设计</text><line x1="105" y1="305" x2="385" y2="305" stroke="#D9E3EE" stroke-width="1.2" /><text x="105" y="345" font-family="微软雅黑" font-size="18" font-weight="normal" fill="#2F3B47" text-anchor="start"><tspan x="105" dy="0">资源分配 → 统一波形</tspan><tspan x="105" dy="45">时分、频分、空分、码分</tspan><tspan x="105" dy="45">通信要可解码，感知要可检测</tspan></text></g><g id="review-02" data-pptx-bounds="445 190 340 360"><rect x="445" y="190" width="340" height="360" fill="#FFFFFF" stroke="#D8E2EE" stroke-width="1.5" rx="14" ry="14" /><circle cx="490" cy="234" r="22" fill="#003F88" stroke="none" stroke-width="1.0" /><text x="490" y="242" font-family="微软雅黑" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">02</text><text x="475" y="286" font-family="微软雅黑" font-size="23" font-weight="bold" fill="#0B3566" text-anchor="start">接收处理</text><line x1="475" y1="305" x2="755" y2="305" stroke="#D9E3EE" stroke-width="1.2" /><text x="475" y="345" font-family="微软雅黑" font-size="18" font-weight="normal" fill="#2F3B47" text-anchor="start"><tspan x="475" dy="0">匹配、稀疏与参数估计</tspan><tspan x="475" dy="45">从回波提取距离、速度、角度</tspan><tspan x="475" dy="45">同时面对噪声、干扰与多径</tspan></text></g><g id="review-03" data-pptx-bounds="815 190 340 360"><rect x="815" y="190" width="340" height="360" fill="#FFFFFF" stroke="#D8E2EE" stroke-width="1.5" rx="14" ry="14" /><circle cx="860" cy="234" r="22" fill="#003F88" stroke="none" stroke-width="1.0" /><text x="860" y="242" font-family="微软雅黑" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">03</text><text x="845" y="286" font-family="微软雅黑" font-size="23" font-weight="bold" fill="#0B3566" text-anchor="start">网络化协作</text><line x1="845" y1="305" x2="1125" y2="305" stroke="#D9E3EE" stroke-width="1.2" /><text x="845" y="345" font-family="微软雅黑" font-size="18" font-weight="normal" fill="#2F3B47" text-anchor="start"><tspan x="845" dy="0">通信辅助感知 + 感知辅助通信</tspan><tspan x="845" dy="45">多节点共享观测、训练与跟踪</tspan><tspan x="845" dy="45">边缘智能、RIS、UAV 是延伸方向</tspan></text></g><g id="review-note" data-pptx-bounds="80 585 1120 54"><rect x="80" y="585" width="1120" height="54" fill="#EAF2FB" stroke="none" stroke-width="0" rx="10" ry="10" /><text x="106" y="618" font-family="微软雅黑" font-size="18" font-weight="bold" fill="#124B83" text-anchor="start">Liu et al. 2022 · Sec. IV–VIII   综述主线从波形与接收机延伸到网络协同。</text></g><g id="page-footer" data-pptx-bounds="80 664 1120 42" data-pptx-role="footer"><line x1="82" y1="665" x2="1198" y2="665" stroke="#D5DEE8" stroke-width="1.2" /><text x="1200" y="695" font-family="微软雅黑" font-size="15" font-weight="normal" fill="#6F7D8A" text-anchor="end">03 / 08</text></g>
+</svg>

@@ -1,0 +1,247 @@
+{
+  "schema": "ppt-master.pptx-delivery-check.v1",
+  "status": "passed-with-advisories",
+  "file": {
+    "path": "D:\\辅修毕设\\组会ppt\\第二次组会汇报_协作通感一体化.pptx",
+    "bytes": 2039387
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "duplicate_parts": [],
+    "canonical_part_collisions": [],
+    "parts": {
+      "entries": 39,
+      "unique": 39,
+      "slides": 8,
+      "notes": 0,
+      "masters": 1,
+      "layouts": 4,
+      "media": 2
+    },
+    "relationships": {
+      "problems": []
+    }
+  },
+  "slides": {
+    "count": 8,
+    "hidden_count": 0,
+    "hidden": []
+  },
+  "fonts": {
+    "theme": {
+      "title": {
+        "latin": "微软雅黑",
+        "ea": "微软雅黑"
+      },
+      "body": {
+        "latin": "微软雅黑 Light",
+        "ea": "微软雅黑 Light"
+      }
+    },
+    "declared": {
+      "latin": [
+        {
+          "value": "Microsoft YaHei",
+          "count": 133
+        },
+        {
+          "value": "OPPOSans R",
+          "count": 30
+        },
+        {
+          "value": "+mn-lt",
+          "count": 27
+        },
+        {
+          "value": "微软雅黑",
+          "count": 14
+        },
+        {
+          "value": "思源黑体 CN Bold",
+          "count": 6
+        },
+        {
+          "value": "微软雅黑 Light",
+          "count": 2
+        },
+        {
+          "value": "+mj-ea",
+          "count": 1
+        },
+        {
+          "value": "+mj-lt",
+          "count": 1
+        }
+      ],
+      "ea": [
+        {
+          "value": "Microsoft YaHei",
+          "count": 145
+        },
+        {
+          "value": "+mn-lt",
+          "count": 18
+        },
+        {
+          "value": "OPPOSans R",
+          "count": 16
+        },
+        {
+          "value": "微软雅黑",
+          "count": 14
+        },
+        {
+          "value": "+mn-ea",
+          "count": 9
+        },
+        {
+          "value": "思源黑体 CN Bold",
+          "count": 6
+        },
+        {
+          "value": "微软雅黑 Light",
+          "count": 2
+        },
+        {
+          "value": "+mj-ea",
+          "count": 1
+        },
+        {
+          "value": "+mj-lt",
+          "count": 1
+        }
+      ],
+      "cs": [
+        {
+          "value": "Microsoft YaHei",
+          "count": 133
+        },
+        {
+          "value": "OPPOSans R",
+          "count": 28
+        },
+        {
+          "value": "+mn-lt",
+          "count": 18
+        },
+        {
+          "value": "微软雅黑",
+          "count": 12
+        },
+        {
+          "value": "+mn-cs",
+          "count": 9
+        },
+        {
+          "value": "思源黑体 CN Bold",
+          "count": 6
+        },
+        {
+          "value": "+mj-ea",
+          "count": 1
+        },
+        {
+          "value": "+mj-lt",
+          "count": 1
+        }
+      ]
+    },
+    "embedded_parts": [],
+    "portability_advisory_faces": [
+      "OPPOSans R",
+      "微软雅黑",
+      "微软雅黑 Light",
+      "思源黑体 CN Bold"
+    ]
+  },
+  "media": {
+    "embedded_count": 2,
+    "external_count": 0,
+    "embedded": [
+      {
+        "part": "ppt/media/image1.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 1117128,
+        "compressed_bytes": 1117473,
+        "reference_count": 3,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image2.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 858592,
+        "compressed_bytes": 858857,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      }
+    ],
+    "external": [],
+    "uncompressed_bytes": 1975720,
+    "archive_compressed_bytes": 1976330,
+    "share_of_archive": 0.96908,
+    "share_of_uncompressed_parts": 0.820175,
+    "top_contributors": [
+      {
+        "part": "ppt/media/image1.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 1117128,
+        "compressed_bytes": 1117473,
+        "reference_count": 3,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image2.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 858592,
+        "compressed_bytes": 858857,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      }
+    ]
+  },
+  "motion": {
+    "transitions": {
+      "carrier_slide_count": 0,
+      "visual_effect_slide_count": 0,
+      "timed_advance_slide_count": 0,
+      "carrier_slides": [],
+      "visual_effect_slides": [],
+      "timed_advance_slides": [],
+      "effects": {}
+    },
+    "object_animations": {
+      "timing_slide_count": 0,
+      "object_animation_slide_count": 0,
+      "audio_timing_slide_count": 0,
+      "timing_slides": [],
+      "object_animation_slides": [],
+      "audio_timing_slides": []
+    }
+  },
+  "errors": [],
+  "advisories": [
+    {
+      "code": "font_portability",
+      "message": "Some fonts declared or referenced by the presentation are outside the common Office/OS portability set; target-system availability was not verified.",
+      "faces": [
+        "OPPOSans R",
+        "微软雅黑",
+        "微软雅黑 Light",
+        "思源黑体 CN Bold"
+      ]
+    }
+  ]
+}

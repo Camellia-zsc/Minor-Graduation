@@ -1,0 +1,5 @@
+2026-12-01 19:21:48 watcher started, waiting for lock release
+[2026-12-01 19:37:21] target unlocked
+[2026-12-01 19:37:21] backed up current target -> v3备份
+[2026-12-01 19:37:21] copied R6, hash=FE4138EDC4FD6B6B5515F2787609E6C4C837D02519FE6646227C4A316A18EE07
+[2026-12-01 19:37:21] DONE ok
