@@ -17,10 +17,10 @@ function out = eval_sensing(Asens, Fcomm, Fsens, sigma2)
 %
 %       G_dedicated(v) = sum_m sum_t |a_{m,v}^H f_{m,t}|^2
 %
-%   感知信噪比 SNR_s(v) = G_total(v) / sigma^2
+%   照射比 snr_total(v) = G_total(v) / sigma^2，不含双程损耗和接收处理
 %
 %   之所以把通信波束也计入总照射能量，是因为目标会反射所有朝向它的
-%   能量，雷达接收端无法区分该能量来自数据流还是专用感知波束。
+%   能量，已知数据的接收端也可利用通信流进行匹配。
 %   这与 Demirhan & Alkhateeb 参考实现中的口径一致。
 
 [M, N, V] = size(Asens);

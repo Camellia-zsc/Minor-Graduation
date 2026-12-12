@@ -15,7 +15,7 @@ function [curve, fig] = exp4_target_separation(cfg)
 %     与 25 度处用户的间隔从 2 度增加到 60 度。
 %
 %   预期结论
-%     间隔小 -> NSP 感知 SNR 急剧下降，MRT 保持高位；
+%     间隔小 -> NSP 照射比 急剧下降，MRT 保持高位；
 %     间隔大 -> NSP 逐渐追上 MRT；
 %     同时 NSP 的通信速率始终不劣于 MRT（因为它把感知泄漏清零了）。
 
@@ -36,7 +36,8 @@ user_rad = 60;
 tgt_rad  = 90;
 seps = 2:2:60;              % 目标与 25 度用户的角度间隔
 
-n_tri = min(cfg.n_trials, 50);
+n_tri = cfg.n_trials;
+samples = zeros(n_tri,numel(seps),4);
 snr_mrt = zeros(numel(seps), 1);
 snr_nsp = zeros(numel(seps), 1);
 rate_mrt = zeros(numel(seps), 1);
@@ -45,10 +46,12 @@ rate_nsp = zeros(numel(seps), 1);
 for i = 1:numel(seps)
     acc = zeros(1, 4);
     for t = 1:n_tri
+        rng(cfg.rng_seed+t);
         topo = make_topo(user_ang, user_rad, 25 + seps(i), tgt_rad);
         [H, A] = build_channel(c, topo);
         r1 = run_scheme(c, H, A, mk('rzf', 'mrt',  'mrt'));
         r2 = run_scheme(c, H, A, mk('rzf', 'null', 'nsp'));
+        samples(t,i,:) = [r1.sensing.snr_total(1) r2.sensing.snr_total(1) r1.comm.sum_rate r2.comm.sum_rate];
         acc = acc + [r1.sensing.snr_total(1), r2.sensing.snr_total(1), ...
                      r1.comm.sum_rate, r2.comm.sum_rate];
     end
@@ -61,6 +64,7 @@ end
 
 curve = struct();
 curve.seps = seps;
+curve.samples = samples;
 curve.snr_mrt = snr_mrt;
 curve.snr_nsp = snr_nsp;
 curve.rate_mrt = rate_mrt;
@@ -70,9 +74,9 @@ fprintf('\n================ 实验四：目标-用户角度间隔 ==============
 fprintf('单 AP 场景, N=%d, U=%d\n', c.N, c.U);
 fprintf('  间隔(deg) = ');
 fprintf('%7.0f', seps(1:3:end));
-fprintf('\n  感知SNR(dB) MRT = ');
+fprintf('\n  照射比(dB) MRT = ');
 fprintf('%7.2f', 10*log10(max(snr_mrt(1:3:end), 1e-12)));
-fprintf('\n  感知SNR(dB) NSP = ');
+fprintf('\n  照射比(dB) NSP = ');
 fprintf('%7.2f', 10*log10(max(snr_nsp(1:3:end), 1e-12)));
 fprintf('\n  和速率      MRT = ');
 fprintf('%7.3f', rate_mrt(1:3:end));
@@ -81,44 +85,45 @@ fprintf('%7.3f', rate_nsp(1:3:end));
 fprintf('\n\n');
 
 % ---------------- 绘图 ----------------
-figdir = ensure_fig_dir();
+figdir = ensure_fig_dir(cfg);
 fig = figure('Position', [60 60 1680 520], 'Color', 'w');
 
-subplot(1, 2, 1);
+subplot(1, 3, 1);
 plot(seps, 10*log10(max(snr_mrt, 1e-12)), '-o', 'LineWidth', 1.8, 'MarkerSize', 5);
 hold on;
 plot(seps, 10*log10(max(snr_nsp, 1e-12)), '-s', 'LineWidth', 1.8, 'MarkerSize', 5);
 hold off;
 xlabel('目标与最近用户的角度间隔 (deg)');
-ylabel('感知 SNR (dB)');
-title('零空间方案在目标靠近用户时失效');
+ylabel('照射比 (dB)');
+title('用户邻近方向的照射损失');
 legend('感知 MRT', '感知 零空间投影', 'Location', 'best');
 grid on;
 
-subplot(1, 2, 2);
+subplot(1, 3, 2);
 plot(seps, rate_mrt, '-o', 'LineWidth', 1.8, 'MarkerSize', 5);
 hold on;
 plot(seps, rate_nsp, '-s', 'LineWidth', 1.8, 'MarkerSize', 5);
 hold off;
 xlabel('目标与最近用户的角度间隔 (deg)');
 ylabel('通信和速率 (bps/Hz)');
-title('零空间方案保护了通信性能');
-legend('感知 MRT', '感知 零空间投影', 'Location', 'best');
+title('通信和速率随角度间隔的变化');
+legend('感知 MRT', '感知 零空间投影', 'Location', 'southeast');
 grid on;
 
 subplot(1, 3, 3);
+yyaxis left
 plot(seps, 10*log10(max(snr_nsp, 1e-12)) - 10*log10(max(snr_mrt, 1e-12)), ...
     '-o', 'LineWidth', 1.8, 'MarkerSize', 5);
-hold on;
+ylabel('照射比变化 (dB)');
+yyaxis right
 plot(seps, rate_nsp - rate_mrt, '-s', 'LineWidth', 1.8, 'MarkerSize', 5);
 hold off;
 xlabel('目标与最近用户的角度间隔 (deg)');
-ylabel('零空间方案相对 MRT 的增益');
-title('零空间方案的净收益');
-legend('感知 SNR 差值 (dB)', '和速率差值 (bps/Hz)', 'Location', 'best');
+ylabel('和速率变化 (bps/Hz)');
+title('NSP 相对 MRT 的变化');
 grid on;
 
-exportgraphics(fig, fullfile(figdir, 'exp4_target_separation.png'), 'Resolution', 150);
+export_panel(fig,figdir,'exp4_target_separation');
 fprintf('图已保存: %s\n\n', fullfile(figdir, 'exp4_target_separation.png'));
 end
 

@@ -13,7 +13,7 @@ function agg = exp1_baseline_compare(cfg)
 %     Comm RZF + Sens NSP   对应 Fang 2026 论文的 Comm RZF-Sensing NS
 %
 %   输出六联图
-%     (1) 和速率          (2) 最差用户 SINR      (3) 感知 SNR
+%     (1) 和速率          (2) 最差用户 SINR      (3) 照射比
 %     (4) 用户 SINR 累积分布（公平性）
 %     (5) ZF 噪声放大因子箱线图（ZF 的代价）
 %     (6) 感知泄漏（对数轴，零空间方案严格为 0）
@@ -43,7 +43,7 @@ fprintf('\n================ 实验一：基线方案对比 ================\n');
 fprintf('蒙特卡洛 %d 次 | M=%d AP, N=%d 天线, U=%d 用户, V=%d 目标 | P=%.1f W/AP, 通信占比 %.2f\n\n', ...
     cfg.n_trials, cfg.M, cfg.N, cfg.U, cfg.V, cfg.P_ap, cfg.p_comm_ratio);
 fprintf('%-24s %8s %10s %11s %10s %11s %10s\n', ...
-    '方案', '和速率', '均SINR', '最差SINR', '感知SNR', '感知泄漏', '噪声放大');
+    '方案', '和速率', '均SINR', '最差SINR', '照射比', '感知泄漏', '噪声放大');
 fprintf('%s\n', repmat('-', 1, 92));
 for s = 1:numel(agg)
     fprintf('%-24s %8.3f %8.2fdB %9.2fdB %8.2fdB %11.2e %8.2fdB\n', agg(s).name, ...
@@ -54,11 +54,11 @@ for s = 1:numel(agg)
         agg(s).leak_sens_max, ...
         10*log10(max(agg(s).max_noise_enh, 1e-12)));
 end
-fprintf('\n注: "噪声放大" 为 max_kappa = ||h||^2/|h^Hf|^2 的均值(dB)，MRT 恒为 0 dB。\n');
+fprintf('\n注: 增益损失按所有样本、AP 和用户中的最大值报告 (dB)。\n');
 fprintf('    "感知泄漏" 为感知波束对通信用户的最大泄漏，越小越好。\n\n');
 
 % ---------------- 绘图 ----------------
-figdir = ensure_fig_dir();
+figdir = ensure_fig_dir(cfg);
 fig = figure('Position', [40 40 1680 900], 'Color', 'w');
 
 short = {'MRT+MRT', 'ZF+MRT', 'RZF+MRT', 'ZF+NSP', 'RZF+NSP'};
@@ -79,12 +79,12 @@ ylabel('最差用户 SINR (dB)');
 title('(2) 通信公平性');
 grid on;
 
-% (3) 感知 SNR
+% (3) 照射比
 subplot(2, 3, 3);
 bar(10*log10(max([agg.snr_total], 1e-12)), 0.55);
 set(gca, 'XTickLabel', short, 'FontSize', 9);
-ylabel('感知 SNR (dB)');
-title('(3) 感知性能');
+ylabel('照射增益 / 参考噪声 (dB)');
+title('(3) 目标方向照射');
 grid on;
 
 % (4) 用户 SINR 累积分布
@@ -115,21 +115,22 @@ ne_mat = zeros(max(n_pts), numel(agg));
 for s = 1:numel(agg)
     ne_mat(1:n_pts(s), s) = ne_cell{s};
 end
-boxplot(ne_mat, 'Labels', short);
-ylabel('噪声放大因子 (dB)');
+groups = repelem((1:numel(short))',size(ne_mat,1));
+boxchart(categorical(groups,1:numel(short),short,'Ordinal',true),ne_mat(:));
+ylabel('相对 MRT 的增益损失 (dB)');
 title('(5) ZF 噪声放大代价');
 grid on;
 
 % (6) 感知泄漏
 subplot(2, 3, 6);
-leak = max([agg.leak_sens_max], 1e-12);
-bar(leak, 0.55);
-set(gca, 'XTickLabel', short, 'FontSize', 9, 'YScale', 'log', 'YLim', [1e-30 1e2]);
-ylabel('感知泄漏 (线性)');
+leak = max([agg.leak_sens_max], 1e-32);
+bar(10*log10(leak),0.55,'BaseValue',-320);
+set(gca, 'XTickLabel', short, 'FontSize', 9);
+ylabel('最大泄漏功率 (dBW，底限 -320)');
 title('(6) 感知对通信的泄漏');
 grid on;
 
-exportgraphics(fig, fullfile(figdir, 'exp1_baseline_compare.png'), 'Resolution', 150);
+export_panel(fig,figdir,'exp1_baseline_compare');
 fprintf('图已保存: %s\n\n', fullfile(figdir, 'exp1_baseline_compare.png'));
 end
 

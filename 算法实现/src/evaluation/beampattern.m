@@ -16,8 +16,7 @@ function [P, grid] = beampattern(beams, grid_deg, N, d_over_lambda)
 %
 %       P(theta) = sum_s |a(theta)^H f_s|^2
 %
-%   多 AP 协作时，用户/目标方向上的总增益是各 AP 贡献的相干叠加，
-%   因此需要把各 AP 的波束合并后再计算，而不是把各 AP 的功率图相加。
+%   跨 AP 累加局部功率图，不含站间传播相位。用户端相干叠加见 eval_comm。
 
 if nargin < 4 || isempty(d_over_lambda)
     d_over_lambda = 0.5;
@@ -34,7 +33,7 @@ for m = 1:M
     Fm = reshape(beams(m, :, :), N, S);
     for s = 1:S
         fs = reshape(Fm(:, s), N, 1);
-        P = P + (abs(A' * fs).^2).';  % 跨 AP 相干叠加
+        P = P + (abs(A' * fs).^2).';
     end
 end
 end

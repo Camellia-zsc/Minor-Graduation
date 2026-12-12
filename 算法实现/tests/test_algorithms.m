@@ -102,6 +102,35 @@ ndeg = sum(res_deg.info_sens.degenerate(:));
 results{end+1} = {'零空间退化时感知波束清零', ndeg > 0, ndeg, ...
     sprintf('%d/(M*V) 组合退化', ndeg)};
 
+dimerr = max(abs(res_ns.info_sens.null_dim-(N-U)));
+results{end+1} = {'null dimension', dimerr==0,dimerr,''};
+results{end+1} = {'unused budget',res_deg.power_ok && ~res_deg.full_power && ...
+    abs(res_deg.unused_power-2)<1e-9,res_deg.unused_power,''};
+soft = run_scheme(cfg,H,Asens,struct('sens','null','lambda',0.5));
+reg = run_scheme(cfg,H,Asens,struct('sens','null','null_alpha',0.01));
+results{end+1} = {'soft leakage',soft.leak_sens>0 && reg.leak_sens>0 && ...
+    all(reg.info_sens.null_dim==N-U),soft.leak_sens,''};
+Hz = H; Hz(:,:,2) = Hz(:,:,1);
+z = run_scheme(cfg,Hz,Asens,opts_ns);
+results{end+1} = {'rank deficient',all(z.info_sens.null_dim==N-U+1) && ...
+    z.leak_sens<1e-12,z.leak_sens,''};
+for prec = {'zf','rzf'}
+    g = run_scheme(cfg,H,Asens,struct('scope','global','comm',prec{1}));
+    results{end+1} = {['global ' prec{1}],g.full_power && ...
+        abs(sum(g.pow_comm)-2)<1e-9,sum(g.pow_comm),''};
+end
+for rho = [0 1]
+    x = run_scheme(cfg,H,Asens,struct('comm','rzf','p_comm_ratio',rho));
+    results{end+1} = {'power endpoint',x.full_power && ...
+        max(abs(x.pow_comm-rho))<1e-9,rho,''};
+end
+cfg.U = 1;
+x = run_scheme(cfg,H(:,:,1),Asens,opts_zf);
+y = run_scheme(cfg,H(:,:,1),Asens,opts_mrt);
+diff1 = norm(x.Fcomm(:)-y.Fcomm(:));
+results{end+1} = {'single UE MRT=ZF',diff1<1e-10,diff1,''};
+results{end+1} = {'baseline full power',res_zf.full_power && res_ns.full_power, ...
+    res_ns.unused_power,''};
 % ---------- 输出 ----------
 fprintf('\n========== 算法正确性测试 ==========\n');
 allok = true;

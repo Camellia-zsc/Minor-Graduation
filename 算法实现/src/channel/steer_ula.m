@@ -9,7 +9,7 @@ function a = steer_ula(theta, N, d_over_lambda)
 %
 %                       a_n = exp(1j*2*pi*(d/lambda)*n*cos(theta))
 %
-%   注意：每个导向矢量模长为 1（N 个单位模元素），不是 sqrt(N)。
+%   每个元素模长为 1，向量二范数为 sqrt(N)。
 
 if nargin < 3 || isempty(d_over_lambda)
     d_over_lambda = 0.5;

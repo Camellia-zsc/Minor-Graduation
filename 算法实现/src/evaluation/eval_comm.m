@@ -19,7 +19,7 @@ function out = eval_comm(H, Fcomm, Fsens, sigma2)
 %
 %   其中 d_u, i_uv, i_ut 都是对所有 AP 的相干求和。这一点很重要：
 %   干扰必须在 AP 维度上先相干求和、再取模平方，直接把各 AP 的功率
-%   相加会低估干扰（因为各 AP 的干扰在用户端是相干叠加的）。
+%   相加忽略交叉项，可能高估或低估实际干扰。
 %
 %   附加诊断量一：ZF 噪声放大因子（逐 AP）
 %       kappa_{m,u} = ||h_{m,u}||^2 / |h_{m,u}^H f_{m,u}|^2
@@ -110,7 +110,7 @@ for u = 1:U
 end
 
 out.noise_enh      = noise_enh;
-out.max_noise_enh  = max(noise_enh(~isnan(noise_enh)));
+out.max_noise_enh  = max(noise_enh(:),[],'omitnan');
 out.mean_noise_enh = mean(noise_enh(~isnan(noise_enh)));
 out.gain_ratio     = gain_ratio;
 out.mean_gain_ratio = mean(gain_ratio(~isnan(gain_ratio)));

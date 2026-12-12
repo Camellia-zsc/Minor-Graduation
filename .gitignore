@@ -24,3 +24,9 @@ __pycache__/
 Thumbs.db
 desktop.ini
 ~$*
+
+# 本地调试与自定义参数，不覆盖随项目交付的正式实验
+算法实现/figures/quick/
+算法实现/results/quick/
+算法实现/figures/custom_*/
+算法实现/results/custom_*/

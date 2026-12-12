@@ -1,12 +1,13 @@
-function [F, info] = sens_nullspace(H, Asens, P, alpha)
+function [F, info] = sens_nullspace(H, Asens, P, alpha, lambda)
 %SENS_NULLSPACE  感知波束的零空间投影（Null-Space Projection, NSP）。
 %
-%   [F, info] = SENS_NULLSPACE(H, Asens, P, alpha)
+%   [F, info] = SENS_NULLSPACE(H, Asens, P, alpha, lambda)
 %
 %   H     : M x N x U 通信信道
-%   Asens : M x N x V 目标导向矢量（模长为 1）
+%   Asens : M x N x V 目标导向矢量（元素模长为 1）
 %   P     : 感知功率预算（标量或 1 x M）
-%   alpha : 投影正则化，0（默认）表示严格投影；>0 时允许少量泄漏
+%   alpha : 正则化参数。仅 alpha=0 且 lambda=1 时保证正交
+%   lambda : 投影强度，0 为 MRT，1 为完整投影（默认）
 %
 %   F     : M x N x V 感知波束矩阵
 %
@@ -27,13 +28,13 @@ function [F, info] = sens_nullspace(H, Asens, P, alpha)
 %
 %   直接得到 Hm^H f = 0，感知泄漏被彻底消除。
 %
-%   代价：零空间维数为 N - rank(Hm)。当用户数接近或超过天线数时，
-%   零空间消失，投影后感知波束被压成零向量，感知能力丧失。
+%   代价：零空间维数为 N - rank(Hm)。当 rank(Hm)=N 时，
+%   严格投影后的专用感知波束为零，通信流仍可能照射目标。
 %   这正是零空间方案的根本约束。
 %
 %   alpha > 0 时使用软投影
 %                   Q = I - Hm (Hm^H Hm + alpha I)^{-1} Hm^H
-%   Q 不再是幂等投影，泄漏约为 O(alpha)，但对病态信道更稳健。
+%   Q 不再幂等。归一化后的泄漏还取决于方向和信道条件数。
 %
 %   数值实现
 %   严格投影用 SVD 取 Hm 列空间的标准正交基 V，Q = I - V V^H；
@@ -42,6 +43,9 @@ function [F, info] = sens_nullspace(H, Asens, P, alpha)
 if nargin < 4 || isempty(alpha)
     alpha = 0;
 end
+if nargin < 5, lambda = 1; end
+validateattributes(lambda,{'numeric'},{'scalar','real','>=',0,'<=',1});
+validateattributes(alpha,{'numeric'},{'scalar','real','finite','nonnegative'});
 
 [M, N, U] = size(H);
 V = size(Asens, 3);
@@ -57,9 +61,10 @@ for m = 1:M
         Rc = chol(G);
         Vc = Hm / Rc;
         Q = eye(N) - Vc * Vc';
+        info.null_dim(m) = N - rank(Hm);
     else
         [Ub, S, ~] = svd(Hm, 'econ');
-        s = diag(S);
+        s = diag(S(:,1:min(N,U)));
         smax = max(s);
         if smax == 0
             Vb = zeros(N, 0);
@@ -68,12 +73,12 @@ for m = 1:M
             Vb = Ub(:, keep);          % 列空间的标准正交基（N x rank）
         end
         Q = eye(N) - Vb * Vb';
-        info.null_dim(m) = N - size(Vb, 1);
+        info.null_dim(m) = N - size(Vb, 2);
     end
 
     for v = 1:V
         av = reshape(Asens(m, :, v), N, 1);
-        fv = Q * av;
+        fv = (1-lambda)*av + lambda*(Q*av);
         nf = norm(fv);
         if nf < 1e-10
             % 零空间不存在（或目标方向完全落在通信子空间内），感知波束被清零
@@ -89,8 +94,11 @@ F = normalize_ap_power(F, P);
 
 info.type = 'sens_nullspace';
 info.alpha = alpha;
+info.lambda = lambda;
 if any(info.degenerate(:))
     info.note = '存在零空间退化的 (AP, 目标) 组合，感知波束被清零。';
+elseif alpha > 0 || lambda < 1
+    info.note = '软投影允许通信泄漏，实际干扰由有效信道计算。';
 else
     info.note = '感知波束对所有通信用户的空间泄漏严格为零。';
 end

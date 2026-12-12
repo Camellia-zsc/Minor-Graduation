@@ -1,11 +1,11 @@
-function fig = exp0_topology(cfg)
+function [fig,curve] = exp0_topology(cfg)
 %EXP0_TOPOLOGY  实验零：系统拓扑与信道模型可视化。
 %
 %   这一组图是论文里"系统模型"一节的配图：
 %     (a) Cell-free 部署拓扑：AP 均匀分布在服务区边缘，用户与目标随机分布；
 %     (b) 通信信道增益 |h_{m,u}|^2 热力图（AP x 用户），展示路径损耗的空间分布；
 %     (c) 三种信道模型（LoS / Rician / i.i.d.）下五种方案的和速率对比，
-%         用来验证"方法之间的相对优劣不依赖于信道模型的选取"。
+%         比较不同信道模型下的排序及变化。
 
 if nargin < 1
     cfg = default_params();
@@ -16,7 +16,7 @@ rng(cfg.rng_seed);
 topo = deploy_topology(cfg);
 [H, A] = build_channel(cfg, topo);
 
-figdir = ensure_fig_dir();
+figdir = ensure_fig_dir(cfg);
 fig = figure('Position', [60 60 1680 520], 'Color', 'w');
 
 % ---------------- (a) 拓扑部署图 ----------------
@@ -80,7 +80,8 @@ schemes(5) = mk('rzf', 'null', 'RZF+NSP');
 
 types = {'los', 'rician', 'iid'};
 labels = {'LoS', 'Rician', 'i.i.d.'};
-n_tri = min(cfg.n_trials, 30);
+n_tri = cfg.n_trials;
+samples = zeros(n_tri,numel(types),numel(schemes));
 rate_mat = zeros(numel(types), numel(schemes));
 
 for k = 1:numel(types)
@@ -89,11 +90,13 @@ for k = 1:numel(types)
     rng(cfg.rng_seed);
     acc = zeros(1, numel(schemes));
     for t = 1:n_tri
+        rng(cfg.rng_seed+t);
         t2 = deploy_topology(c);
         [H2, A2] = build_channel(c, t2);
         for s = 1:numel(schemes)
             res = run_scheme(c, H2, A2, schemes(s));
             acc(s) = acc(s) + res.comm.sum_rate;
+            samples(t,k,s) = res.comm.sum_rate;
         end
     end
     rate_mat(k, :) = acc / n_tri;
@@ -101,12 +104,13 @@ end
 
 bar(rate_mat);
 set(gca, 'XTickLabel', labels, 'FontSize', 10);
-legend({schemes.name}, 'Location', 'northwest', 'FontSize', 8);
+legend({schemes.name}, 'Location', 'southoutside', 'NumColumns',3, 'FontSize', 8);
 ylabel('通信和速率 (bps/Hz)');
 title('(c) 信道模型对方案对比的影响');
 grid on;
 
-exportgraphics(fig, fullfile(figdir, 'exp0_topology.png'), 'Resolution', 150);
+curve = struct('topo',topo,'gain',gain,'rate',rate_mat,'samples',samples);
+export_panel(fig,figdir,'exp0_topology');
 fprintf('\n图已保存: %s\n\n', fullfile(figdir, 'exp0_topology.png'));
 end
 

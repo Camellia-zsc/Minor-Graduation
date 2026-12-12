@@ -3,7 +3,7 @@ function [F, info] = sens_mrt(Asens, P)
 %
 %   [F, info] = SENS_MRT(Asens, P)
 %
-%   Asens : M x N x V 目标导向矢量（模长为 1）
+%   Asens : M x N x V 目标导向矢量（元素模长为 1）
 %   P     : 感知功率预算（标量或 1 x M）
 %   F     : M x N x V 感知波束矩阵
 %

@@ -35,9 +35,36 @@ p.shadow_sigma_dB = 4;      % 阴影衰落标准差 (dB)
 
 % ---------- 4. 数值与算法参数 ----------
 p.rng_seed = 20260909;   % 随机种子，保证结果可复现
-p.alpha_rzf = [];        % RZF 正则化因子；[] 表示自动取 U*sigma_u2/P_total
-p.null_alpha = 0;        % 零空间投影正则化；0 表示严格投影（泄漏严格为零）
+p.alpha_rzf = [];        % RZF 无量纲因子，留空时按每站通信功率计算
+p.null_alpha = 0;       % 配合 lambda=1 实现严格投影
 
 % ---------- 5. 实验设置 ----------
 p.n_trials = 100;        % 蒙特卡洛次数（拓扑随机化）
+
+% ---------- 6. 波形、回波、融合及联合设计 ----------
+p.fc = 3.5e9;
+p.c0 = 299792458;
+p.K = 256;               % 占用全部子载波，FFT 为酉变换
+p.df = 120e3;
+p.L = 32;                % 每帧 OFDM 符号数
+p.cp = 64;
+p.snr_db = -5:5:25;
+p.echo_db = -35:5:5;
+p.tap_delays = [0 3 5 6 8];
+p.tap_db = [0 -8 -17 -21 -25];
+p.max_bits = 1e7;
+p.min_errors = 200;
+p.echo_radius = 80;      % 双程幅度归一化参考距离 (m)
+p.echo_noise = 100;      % 单位反射率参考噪声方差
+p.angle_grid = 0:0.25:180;
+p.prior_deg = 2;
+p.prior_range_sd = 4;
+p.node_counts = [1 2 4 8];
+p.total_antennas = 64;
+p.total_watts = 4;
+p.phase_sd = [0 5 10 20 30 45];
+p.grid = 0:0.05:1;
+p.threshold_db = 0;
+p.thresholds = [-5 0 5 10];
+p.prior_sweep = [0 2 5 10];
 end

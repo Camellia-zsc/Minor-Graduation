@@ -4,15 +4,9 @@ function [curve, fig] = exp6_power_sweep(cfg)
 %   回答的问题：三种方法在不同发射功率区间各有什么优势？
 %
 %   这是论文里最常用的一类性能图，横轴是每个 AP 的总发射功率，
-%   纵轴是和速率、最差用户 SINR、感知 SNR。
+%   纵轴是和速率、最差用户 SINR、照射比。
 %
-%   预期结论
-%     - 低功率区（干扰受限）：零空间方案优势最明显，
-%       因为它把感知泄漏压到零，通信用户不再被感知波束拖累；
-%     - 高功率区（噪声受限）：三种方法的差距收窄，
-%       因为干扰相对于噪声越来越不重要；
-%     - 感知 SNR 随功率近似 10log10(P) 线性增长，方法之间的差值保持恒定，
-%       这说明零空间投影的代价是"固定的空间自由度损失"而非"功率效率损失"。
+%   固定信道和噪声，检查由噪声受限向干扰受限的变化。
 
 if nargin < 1
     cfg = default_params();
@@ -29,7 +23,8 @@ schemes(5) = mk('rzf', 'null', 'Comm RZF + Sens NSP');
 
 P_list = logspace(-1, 1, 13);        % 0.1 W ~ 10 W
 n_sch = numel(schemes);
-n_tri = min(cfg.n_trials, 40);
+n_tri = cfg.n_trials;
+samples = zeros(n_tri,numel(P_list),n_sch,3);
 
 rate = zeros(n_sch, numel(P_list));
 minsinr = zeros(n_sch, numel(P_list));
@@ -39,10 +34,12 @@ for i = 1:numel(P_list)
     c = cfg;
     c.P_ap = P_list(i);
     for t = 1:n_tri
+        rng(cfg.rng_seed+t);
         topo = deploy_topology(c);
         [H, A] = build_channel(c, topo);
         for s = 1:n_sch
             res = run_scheme(c, H, A, schemes(s));
+            samples(t,i,s,:) = [res.comm.sum_rate res.comm.min_sinr res.sensing.snr_total(1)];
             rate(s, i)    = rate(s, i) + res.comm.sum_rate;
             minsinr(s, i) = minsinr(s, i) + res.comm.min_sinr;
             snr(s, i)     = snr(s, i) + res.sensing.snr_total(1);
@@ -59,6 +56,7 @@ curve.rate = rate;
 curve.min_sinr = minsinr;
 curve.snr = snr;
 curve.names = {schemes.name};
+curve.samples = samples;
 
 fprintf('\n================ 实验六：发射功率扫描 ================\n');
 fprintf('P (W) = ');
@@ -72,7 +70,7 @@ end
 fprintf('\n');
 
 % ---------------- 绘图 ----------------
-figdir = ensure_fig_dir();
+figdir = ensure_fig_dir(cfg);
 fig = figure('Position', [60 60 1680 520], 'Color', 'w');
 
 subplot(1, 3, 1);
@@ -111,13 +109,13 @@ for s = 1:n_sch
 end
 hold off;
 xlabel('每个 AP 发射功率 (W)');
-ylabel('感知 SNR (dB)');
-title('(3) 感知 SNR vs 发射功率');
+ylabel('照射比 (dB)');
+title('(3) 照射比 vs 发射功率');
 legend('Location', 'northwest');
 grid on;
 xscale('log');
 
-exportgraphics(fig, fullfile(figdir, 'exp6_power_sweep.png'), 'Resolution', 150);
+export_panel(fig,figdir,'exp6_power_sweep');
 fprintf('图已保存: %s\n\n', fullfile(figdir, 'exp6_power_sweep.png'));
 end
 

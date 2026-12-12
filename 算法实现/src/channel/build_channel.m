@@ -9,7 +9,7 @@ function [H, Asens, aux] = build_channel(p, topo)
 %
 %   输出
 %     H     : M x N x U 通信信道，H(m,:,u) 为 AP m 到用户 u 的信道（1 x N）
-%     Asens : M x N x V 感知导向矢量，模长为 1 的单位导向矢量
+%     Asens : M x N x V 感知导向矢量，每个元素模长为 1
 %     aux   : 辅助信息（距离、角度、路径损耗）
 %
 %   信道模型
@@ -30,6 +30,8 @@ aux.angle_ue    = zeros(M, U);
 aux.angle_tgt   = zeros(M, V);
 
 K_lin = 10^(p.K_rician_dB/10);
+axis_angle = zeros(1,M);
+if isfield(topo,'axis_angle'), axis_angle=topo.axis_angle; end
 
 for m = 1:M
     ap = topo.ap_pos(:, m);
@@ -37,7 +39,7 @@ for m = 1:M
     for u = 1:U
         d_vec = topo.ue_pos(:, u) - ap;
         d = norm(d_vec);
-        theta = atan2(d_vec(2), d_vec(1));
+        theta = atan2(d_vec(2), d_vec(1))-axis_angle(m);
         a = steer_ula(theta, N, p.d_over_lambda);
 
         beta = (p.d0/max(d, p.d0))^p.pathloss_exp;
@@ -63,7 +65,7 @@ for m = 1:M
     for v = 1:V
         d_vec = topo.target_pos(:, v) - ap;
         d = norm(d_vec);
-        theta = atan2(d_vec(2), d_vec(1));
+        theta = atan2(d_vec(2), d_vec(1))-axis_angle(m);
         % 感知目标按单位 RCS 处理，波束设计只需其方向
         Asens(m, :, v) = steer_ula(theta, N, p.d_over_lambda).';
         aux.dist_target(m, v)  = d;

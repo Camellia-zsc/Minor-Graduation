@@ -32,9 +32,7 @@ function [F, info] = prec_rzf(H, P, kappa, scope, power_mode)
 %   文献中的取值而不受路径损耗尺度的影响。
 %
 %   功率分配
-%   不对各用户波束做等功率归一化。等功率化虽然对 ZF 无害（逐列缩放不
-%   改变零陷），但会破坏 RZF 设计的干扰-噪声平衡：RZF 中每个用户的
-%   波束功率与其有效信道增益成反比，正是用来平衡干扰与噪声的。
+%   默认逐流等功率。total 模式仅缩放整体，保留列之间原始功率比。
 
 if nargin < 3 || isempty(kappa)
     error('prec_rzf:kappa', '请显式给出 kappa（或在 run_scheme 中自动计算）。');
@@ -47,6 +45,15 @@ if nargin < 5 || isempty(power_mode)
 end
 
 [M, N, U] = size(H);
+validateattributes(kappa,{'numeric'},{'scalar','finite','real','nonnegative'});
+if strcmpi(scope,'global')
+    Hs = reshape(permute(H,[2 1 3]),N*M,U);
+    alpha = kappa*mean(sum(abs(Hs).^2,1));
+    [F, info] = prec_zf(H,P,alpha,'global',power_mode);
+    info.type = 'rzf';
+    info.kappa = kappa;
+    return
+end
 alpha = zeros(M, 1);
 for m = 1:M
     Hm = reshape(H(m, :, :), N, U);
@@ -63,6 +70,10 @@ end
 F = zeros(M, N, U);
 for m = 1:M
     Hm = reshape(H(m, :, :), N, U);
+    if alpha(m) == 0
+        F(m,:,:) = reshape(pinv(Hm'),[1 N U]);
+        continue
+    end
     G = Hm' * Hm + alpha(m) * eye(U);
     Rc = chol(G);
     W = (Hm / Rc) / Rc';                % = Hm * (Hm^H Hm + alpha I)^{-1}
@@ -71,9 +82,6 @@ end
 
 if strcmpi(scope, 'local')
     F = normalize_ap_power(F, P, power_mode);
-elseif strcmpi(scope, 'global')
-    P = P(:).';
-    F = F * sqrt(sum(P) / sum(abs(F(:)).^2));
 else
     error('prec_rzf:scope', 'scope 只能是 ''local'' 或 ''global''。');
 end

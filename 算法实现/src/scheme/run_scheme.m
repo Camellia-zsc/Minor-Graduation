@@ -14,6 +14,7 @@ function res = run_scheme(cfg, H, Asens, opts)
 %       .p_comm_ratio: 通信功率占比 (0~1)
 %       .kappa       : RZF 无量纲正则化系数；[] 表示自动
 %       .null_alpha  : 零空间投影正则化；0 表示严格投影
+%       .lambda      : 0 为感知 MRT，1 为完整投影，默认 1
 %       .power_mode  : 'equal'（每个 AP 内各数据流等功率，默认）| 'total'
 %       .name        : 方案名称（用于绘图图例）
 %
@@ -27,12 +28,17 @@ opts = fill_default(opts, 'comm',        'mrt');
 opts = fill_default(opts, 'sens',        'mrt');
 opts = fill_default(opts, 'scope',       'local');
 opts = fill_default(opts, 'p_comm_ratio', cfg.p_comm_ratio);
-opts = fill_default(opts, 'kappa',       []);
+if isfield(cfg,'alpha_rzf'), default_kappa=cfg.alpha_rzf; else, default_kappa=[]; end
+opts = fill_default(opts, 'kappa',       default_kappa);
 opts = fill_default(opts, 'null_alpha',  cfg.null_alpha);
+opts = fill_default(opts, 'lambda', 1);
 opts = fill_default(opts, 'power_mode',  'equal');
 opts = fill_default(opts, 'name',        sprintf('%s + %s', upper(opts.comm), upper(opts.sens)));
 
-M = cfg.M;  U = cfg.U;  V = cfg.V;
+M = cfg.M;  U = cfg.U;
+validateattributes(opts.p_comm_ratio,{'numeric'},{'scalar','real','>=',0,'<=',1});
+validateattributes(cfg.P_ap,{'numeric'},{'scalar','real','finite','nonnegative'});
+assert(any(strcmpi(opts.scope,{'local','global'})), 'Invalid power scope.');
 
 % ---------- 功率分配 ----------
 P_comm_ap = opts.p_comm_ratio * cfg.P_ap;      % 每个 AP 的通信功率
@@ -59,7 +65,7 @@ switch lower(opts.sens)
     case 'mrt'
         [Fsens, info_sens] = sens_mrt(Asens, P_sens_ap);
     case 'null'
-        [Fsens, info_sens] = sens_nullspace(H, Asens, P_sens_ap, opts.null_alpha);
+        [Fsens, info_sens] = sens_nullspace(H, Asens, P_sens_ap, opts.null_alpha,opts.lambda);
     otherwise
         error('run_scheme:sens', '未知的感知波束方式: %s', opts.sens);
 end
@@ -85,7 +91,14 @@ end
 res.pow_comm = pow_comm;
 res.pow_sens = pow_sens;
 res.pow_total = pow_comm + pow_sens;
-res.power_ok  = all(abs(res.pow_total - cfg.P_ap) < 1e-9 * max(cfg.P_ap, 1));
+tol = 1e-9 * max(cfg.P_ap,1);
+res.ap_power_ok = all(res.pow_total <= cfg.P_ap+tol);
+res.unused_power = max(0,M*cfg.P_ap-sum(res.pow_total));
+res.power_ok = res.ap_power_ok;
+if strcmpi(opts.scope,'global')
+    res.power_ok = sum(res.pow_total) <= M*(cfg.P_ap+tol);
+end
+res.full_power = res.power_ok && res.unused_power <= M*tol;
 
 % ---------- 零陷校验 ----------
 % 干扰（用户间）与感知泄漏是否被压到零

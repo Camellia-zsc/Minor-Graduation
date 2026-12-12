@@ -12,6 +12,10 @@ addpath(fullfile(root, 'src', 'channel'));
 addpath(fullfile(root, 'src', 'beamforming'));
 addpath(fullfile(root, 'src', 'evaluation'));
 addpath(fullfile(root, 'src', 'scheme'));
+for part = {'waveform','receiver','sensing','cooperation','optimization'}
+    folder = fullfile(root,'src',part{1});
+    if isfolder(folder), addpath(folder); end
+end
 addpath(fullfile(root, 'experiments'));
 addpath(fullfile(root, 'tests'));
 end

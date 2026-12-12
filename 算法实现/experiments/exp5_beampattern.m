@@ -1,4 +1,4 @@
-function fig = exp5_beampattern(cfg)
+function [fig,curve] = exp5_beampattern(cfg)
 %EXP5_BEAMPATTERN  实验五：发射波束图对比。
 %
 %   回答的问题：从波束图上直观看出三种方法在空间上的行为差异。
@@ -6,9 +6,9 @@ function fig = exp5_beampattern(cfg)
 %   预期现象
 %     - 感知 MRT：目标方向出现主瓣，但在用户方向也有明显旁瓣，
 %       这些旁瓣就是干扰通信用户的泄漏来源；
-%     - 通信 ZF / RZF：用户方向被压出零陷，但目标方向的能量随之下降；
-%     - 感知零空间投影：目标方向保留主瓣，同时在所有用户方向压出零陷，
-%       代价是目标方向增益低于未投影的 MRT。
+%     - 通信 ZF 在满列秩时抑制其它用户流，RZF 允许残差；
+%     - 纯视距下的感知严格投影在用户方向形成零陷。多径下
+%       与通信信道正交不等于在几何方向图上处处为零。
 %
 %   角度约定
 %   本项目采用 ULA 端射约定 a_n = exp(1j*2*pi*(d/lambda)*n*cos(theta))，
@@ -21,6 +21,7 @@ end
 setup_paths();
 rng(cfg.rng_seed);
 
+cfg.channel_type = 'los';
 topo = deploy_topology(cfg);
 [H, A] = build_channel(cfg, topo);
 
@@ -48,7 +49,7 @@ end
 d = topo.target_pos(:, 1) - topo.ap_pos(:, 1);
 tgt_ang = rad2deg(ula_angle_map(atan2(d(2), d(1))));
 
-figdir = ensure_fig_dir();
+figdir = ensure_fig_dir(cfg);
 fig = figure('Position', [80 80 1360 520], 'Color', 'w');
 
 subplot(1, 2, 1);
@@ -65,7 +66,7 @@ xline(tgt_ang, '-', 'Color', [0.85 0.33 0.10], 'LineWidth', 1.6, 'HandleVisibili
 hold off;
 xlabel('等效方位角 (deg)');
 ylabel('归一化增益 (dB)');
-title(sprintf('全网相干叠加波束图 (M=%d, N=%d)', cfg.M, cfg.N));
+title(sprintf('各站方向图功率和 (M=%d, N=%d)', cfg.M, cfg.N));
 legend('Location', 'southwest');
 grid on;
 ylim([-30 2]);
@@ -79,7 +80,7 @@ P1 = beampattern(res_mrt.Fsens(1, :, :), ang_grid, cfg.N, cfg.d_over_lambda);
 P2 = beampattern(res_nsp.Fsens(1, :, :), ang_grid, cfg.N, cfg.d_over_lambda);
 plot(ang_grid, 10*log10(max(P1/max(P1), 1e-6)), 'LineWidth', 1.8, 'DisplayName', '感知 MRT');
 hold on;
-plot(ang_grid, 10*log10(max(P2/max(P2), 1e-6)), 'LineWidth', 1.8, 'DisplayName', '感知 零空间投影');
+plot(ang_grid, 10*log10(max(P2/max(P1), 1e-6)), 'LineWidth', 1.8, 'DisplayName', '感知 零空间投影');
 for u = 1:cfg.U
     xline(ue_ang(u), '--', 'Color', [0.45 0.65 0.25], 'LineWidth', 1.0, ...
         'HandleVisibility', 'off');
@@ -93,7 +94,8 @@ legend('Location', 'southwest');
 grid on;
 ylim([-30 2]);
 
-exportgraphics(fig, fullfile(figdir, 'exp5_beampattern.png'), 'Resolution', 150);
+curve = struct('angles',ang_grid,'total',P,'mrt',P1,'nsp',P2,'userAngles',ue_ang,'targetAngle',tgt_ang);
+export_panel(fig,figdir,'exp5_beampattern');
 fprintf('\n图已保存: %s\n\n', fullfile(figdir, 'exp5_beampattern.png'));
 end
 

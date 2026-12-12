@@ -81,8 +81,8 @@ switch lower(scope)
         end
         % 全网总功率约束（全局缩放标量，保持虚拟阵列的相对结构）
         P = P(:).';
-        Ptot = sum(P);
-        F = F * sqrt(Ptot / sum(abs(F(:)).^2));
+        if isscalar(P), P = repmat(P,1,M); end
+        F = F .* sqrt(sum(P) / max(sum(abs(F(:)).^2),realmin));
         info.rank = r;
 
     otherwise
@@ -111,7 +111,7 @@ else
     % 注意 MATLAB 的第三个输出是 V 本身，分解写成 Hm = Us*S*Vh'，
     % 因此 ZF 解为 W = Us*diag(1/s)*Vh'。
     [Us, S, Vh] = svd(Hm, 'econ');
-    s = diag(S);
+    s = diag(S(:,1:min(N,U)));
     smax = max(s);
     if smax == 0
         W = zeros(N, U);

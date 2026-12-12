@@ -38,21 +38,23 @@ if ~ok
 end
 
 % ---------- 2~8. 实验 ----------
-exp0_topology(cfg);
+[~,curve0] = exp0_topology(cfg);
 agg1 = exp1_baseline_compare(cfg);
 curve2 = exp2_power_split_tradeoff(cfg);
 curve3 = exp3_antenna_scaling(cfg);
 curve4 = exp4_target_separation(cfg);
-exp5_beampattern(cfg);
+[~,curve5] = exp5_beampattern(cfg);
 curve6 = exp6_power_sweep(cfg);
 
 % ---------- 保存数值结果 ----------
 results = struct();
 results.cfg = cfg;
+results.exp0 = curve0;
 results.exp1 = agg1;
 results.exp2 = curve2;
 results.exp3 = curve3;
 results.exp4 = curve4;
+results.exp5 = curve5;
 results.exp6 = curve6;
 results.timestamp = datestr(now, 'yyyy-mm-dd HH:MM:SS');
 save(fullfile(root, 'results.mat'), 'results');
@@ -69,5 +71,5 @@ for i = 1:numel(figs)
     fprintf('   %s\n', fullfile(figdir, figs(i).name));
 end
 fprintf('\n在 MATLAB 里查看某张图：\n');
-fprintf('   >> openfig(''%s'')\n', fullfile(figdir, figs(1).name));
+fprintf('   >> open(''%s'')\n', fullfile(figdir, figs(1).name));
 fprintf('\n');
